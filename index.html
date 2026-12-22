@@ -298,7 +298,7 @@
           />
 
           <!-- Nhóm rỗng: JS sẽ vẽ các điểm dừng vào đây (CHỈ 1 LẦN) -->
-          <g id="stops"></g>
+          <g class="hbug" data-bug="1" role="button" tabindex="0" aria-label="Hidden bug" transform="translate(318 482) rotate(-20)"><circle r="16" fill="transparent"/><g stroke="#13324d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -2l-5-3M-5 2l-5 1M-4 5l-4 4M5 -2l5-3M5 2l5 1M4 5l4 4M-2 -8l-3-4M2 -8l3-4" fill="none"/><ellipse cy="1" rx="7" ry="8" fill="#d8392b"/><path d="M0 -7V9" fill="none"/><circle cy="-7" r="4" fill="#13324d"/><circle cx="-3.5" cy="0" r="1.4" fill="#13324d" stroke="none"/><circle cx="3.5" cy="3" r="1.4" fill="#13324d" stroke="none"/></g></g><g id="stops"></g>
         </svg>
       </div>
 
@@ -426,7 +426,7 @@ Running 67 tests using 6 workers
 <div id="tc-pim" hidden><p class="tcmeta"><span><b>Module:</b> PIM · Add Employee</span><span><b>Run:</b> 22 Dec 2026</span><span><b>Result:</b> 32 of 32 as expected, 2 known bugs</span></p><div class="tcwrap"><table class="tct"><thead><tr><th>ID</th><th>Title</th><th>Test data / steps</th><th>Expected result</th><th>Type</th><th>Result</th></tr></thead><tbody><tr><td>PIM12</td><td>Disabled account cannot log in</td><td>Add employee with login, status Disabled → log in with it</td><td>“Account disabled” message</td><td><span class="tp">Negative</span></td><td><span class="pass">Pass</span></td></tr><tr><td>PIM19</td><td>Duplicate Employee Id is blocked</td><td>Add employee with Id X → add another with the same Id</td><td>“Employee Id already exists”, not saved</td><td><span class="tp">Validation</span></td><td><span class="pass">Pass</span></td></tr><tr><td>PIM22</td><td>Profile picture over 1MB</td><td>Upload an image larger than 1MB</td><td>“Attachment Size Exceeded” message</td><td><span class="tp">Boundary</span></td><td><span class="pass">Pass</span></td></tr><tr><td>PIM24</td><td>Empty login fields show Required</td><td>Turn on Create Login Details → leave all empty → Save</td><td>3 “Required” messages, not saved</td><td><span class="tp">Validation</span></td><td><a class="known" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/1" target="_blank" rel="noopener">Known bug #1</a></td></tr><tr><td>PIM30</td><td>Name spaces are trimmed</td><td>First Name with spaces before and after → Save</td><td>Name saved without the spaces</td><td><span class="tp">Negative</span></td><td><a class="known" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/2" target="_blank" rel="noopener">Known bug #2</a></td></tr><tr><td>PIM32</td><td>ESS user cannot open Add Employee</td><td>Admin creates an ESS user → ESS user opens the Add Employee URL</td><td>“Credential Required”, page is blocked</td><td><span class="tp">Role</span></td><td><span class="pass">Pass</span></td></tr></tbody></table></div></div>
 <p class="tcmeta" style="margin-top:12px"><span>All 66 tests are in the <a href="https://github.com/quangtran789/orangehrm-playwright-automation" target="_blank" rel="noopener" style="color:#d8392b;font-weight:700">GitHub repo ↗</a></span></p>
 </div></section>
-<section id="skills">
+<section id="skills"><button type="button" class="hbug hb hb2" data-bug="2" aria-label="Hidden bug"><svg viewBox="-14 -14 28 28" width="22" height="22" style="transform:rotate(25deg)" aria-hidden="true"><g stroke="#13324d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -2l-5-3M-5 2l-5 1M-4 5l-4 4M5 -2l5-3M5 2l5 1M4 5l4 4M-2 -8l-3-4M2 -8l3-4" fill="none"/><ellipse cy="1" rx="7" ry="8" fill="#d8392b"/><path d="M0 -7V9" fill="none"/><circle cy="-7" r="4" fill="#13324d"/><circle cx="-3.5" cy="0" r="1.4" fill="#13324d" stroke="none"/><circle cx="3.5" cy="3" r="1.4" fill="#13324d" stroke="none"/></g></svg></button>
       <!-- Mép trên dạng sóng -->
       <svg
         class="wave"
@@ -473,6 +473,22 @@ Running 67 tests using 6 workers
         <div class="sk" id="sk"></div>
       </div>
     </section>
+    <style>
+.sea .mv{transform-box:fill-box;transform-origin:center}
+.sea .bob{animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(2.5px) rotate(-1.5deg)}}
+.sea .swim{animation:swim 6s ease-in-out infinite}
+.sea .swimr{animation:swimr 7s ease-in-out infinite}
+@keyframes swim{0%,100%{transform:translateX(0)}50%{transform:translateX(14px)}}
+@keyframes swimr{0%,100%{transform:translateX(0)}50%{transform:translateX(-14px)}}
+.sea .s3{animation-duration:5s;animation-delay:-2s}.sea .s5{animation-duration:8s;animation-delay:-3s}.sea .s6{animation-delay:-1s}
+.sea .float{animation:fl 4s ease-in-out infinite}@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sea .jelly{animation:jl 5s ease-in-out infinite}@keyframes jl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.sea .rise{animation:rise 4s linear infinite}
+@keyframes rise{0%{opacity:0;transform:translateY(0)}15%{opacity:.8}100%{opacity:0;transform:translateY(-60px)}}
+.sea .r1{animation-delay:-1s;animation-duration:5s}.sea .r2{animation-delay:-2.5s}.sea .r3{animation-delay:-3.2s;animation-duration:4.6s}.sea .r4{animation-delay:-.6s;animation-duration:5.5s}
+@media(prefers-reduced-motion:reduce){.sea .mv{animation:none!important}.sea .rise{opacity:0}}
+</style>
     <div class="sea" aria-hidden="true">
       <svg
         viewBox="0 0 1200 220"
@@ -531,6 +547,7 @@ Running 67 tests using 6 workers
           stroke-width="7"
           stroke-linecap="round"
         />
+        <g class="bubbles"><circle class="mv rise r0" cx="164" cy="128" r="2.4" fill="#fff" opacity="0"/><circle class="mv rise r1" cx="270" cy="150" r="2" fill="#fff" opacity="0"/><circle class="mv rise r2" cx="990" cy="150" r="2.2" fill="#fff" opacity="0"/><circle class="mv rise r3" cx="700" cy="118" r="1.8" fill="#fff" opacity="0"/><circle class="mv rise r4" cx="1110" cy="96" r="1.8" fill="#fff" opacity="0"/></g>
         <g class="reef"><defs>
 <linearGradient id="sgPink" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b9405a"/><stop offset=".55" stop-color="#e8677c"/><stop offset="1" stop-color="#ffb3bd"/></linearGradient>
 <linearGradient id="sgOrange" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b8582a"/><stop offset=".6" stop-color="#ee8a3f"/><stop offset="1" stop-color="#ffc98a"/></linearGradient>
@@ -546,6 +563,7 @@ Running 67 tests using 6 workers
           stroke-width="7"
           stroke-linecap="round"
         /><path d="M560 256V220q-12-18 0-32q12-14 0-26" fill="none" stroke="#2a8a6e" stroke-width="7" stroke-linecap="round"/>
+        <g class="mv swim s1">
         <g
           transform="translate(140 146) scale(1.05 1.05)"
           stroke-linejoin="round"
@@ -604,7 +622,8 @@ Running 67 tests using 6 workers
             stroke="#13324d"
             stroke-width="1.4"
           />
-        </g>
+        </g></g>
+        <g class="mv swimr s2">
         <g
           transform="translate(1012 166) scale(-1 1)"
           stroke-linejoin="round"
@@ -663,7 +682,8 @@ Running 67 tests using 6 workers
             stroke="#13324d"
             stroke-width="1.4"
           />
-        </g>
+        </g></g>
+        <g class="mv swim s3">
         <g
           transform="translate(1060 192) scale(0.8 0.8)"
           stroke-linejoin="round"
@@ -722,13 +742,14 @@ Running 67 tests using 6 workers
             stroke="#13324d"
             stroke-width="1.4"
           />
-        </g>
+        </g></g>
         <g fill="#fff" opacity=".7">
           <circle cx="160" cy="128" r="3" />
           <circle cx="166" cy="118" r="2" />
           <circle cx="994" cy="150" r="2.5" />
           <circle cx="988" cy="140" r="1.8" />
         </g>
+        <g class="mv float s4">
         <g
           transform="translate(260 170) scale(1)"
           stroke-linejoin="round"
@@ -786,7 +807,8 @@ Running 67 tests using 6 workers
             stroke="#13324d"
             stroke-width="1.6"
           />
-        </g>
+        </g></g>
+        <g class="mv swim s5">
         <g
           transform="translate(760 176) scale(0.95 0.95)"
           stroke-linejoin="round"
@@ -832,7 +854,8 @@ Running 67 tests using 6 workers
             stroke-width="1.3"
           />
           <circle cx="10.8" cy="-3" r="1.7" fill="#13324d" />
-        </g>
+        </g></g>
+        <g class="mv jelly">
         <g
           transform="translate(1112 118) scale(1)"
           stroke-linecap="round"
@@ -867,10 +890,11 @@ Running 67 tests using 6 workers
           />
           <circle cx="-8" cy="0" r="1.4" fill="#f3a86a" />
           <circle cx="8" cy="0" r="1.4" fill="#f3a86a" />
-        </g>
+        </g></g>
         
         
         
+        <g class="mv swimr s6">
         <g
           transform="translate(668 136) scale(-0.8 0.8)"
           stroke-linejoin="round"
@@ -929,7 +953,8 @@ Running 67 tests using 6 workers
             stroke="#13324d"
             stroke-width="1.4"
           />
-        </g>
+        </g></g>
+        <g class="mv bob">
         <g
           transform="translate(560 2)"
           stroke-linejoin="round"
@@ -981,7 +1006,7 @@ Running 67 tests using 6 workers
           />
           <g transform="translate(23.6 -25.4) rotate(56.8) scale(0.92) translate(-20.02 3.9)"><path d="M5.7578125 1.998046875 3.66845703125 0.0H1.890625L0.4619140625 -1.42333984375V-5.7041015625L1.890625 -7.12744140625H3.72216796875V-5.7041015625H2.8359375V-1.42333984375H4.7158203125L7.03076171875 0.7626953125ZM6.3271484375 -0.38671875 4.97900390625 -1.6328125V-5.7041015625H4.08740234375V-7.12744140625H5.9296875L7.35302734375 -5.7041015625V-1.42333984375Z M12.0205078125 0.0V-1.42333984375H12.9013671875V-7.12744140625H15.275390625V-1.42333984375L13.85205078125 0.0ZM9.818359375 0.0 8.3896484375 -1.42333984375V-7.12744140625H10.76904296875V-1.42333984375H11.64453125V0.0Z M21.4521484375 0.0 21.1513671875 -0.77880859375H18.8203125L19.314453125 -2.19140625H20.603515625L18.69677734375 -7.12744140625H21.01171875L23.85302734375 0.0ZM15.89306640625 0.0 18.43896484375 -6.80517578125 19.49169921875 -3.974609375 18.1865234375 0.0Z M28.84814453125 0.0 24.52978515625 -7.12744140625H27.0380859375L31.37255859375 0.0ZM31.37255859375 -0.6767578125 29.3046875 -4.08203125V-7.12744140625H31.37255859375ZM24.52978515625 0.0V-6.45068359375L26.59765625 -3.0615234375V0.0Z M34.0419921875 0.0 32.61865234375 -1.42333984375V-5.7041015625L34.0419921875 -7.12744140625H34.99267578125V-1.42333984375H37.0283203125V0.0ZM37.1357421875 -4.98974609375V-5.7041015625H35.36865234375V-7.12744140625H38.263671875L39.509765625 -5.7041015625V-4.98974609375ZM37.404296875 0.0V-2.54052734375H36.24951171875V-3.953125H39.509765625V0.0Z" fill="#d8392b" stroke="#13324d" stroke-width="1" paint-order="stroke" stroke-linejoin="round"/></g>
           <text x="-1" y="13.5" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="7.5" letter-spacing="1.6" fill="#fcefd2" stroke="none">TESTER</text>
-        </g>
+        </g></g>
         <defs>
           <pattern
             id="mesh"
@@ -1355,7 +1380,7 @@ Running 67 tests using 6 workers
       </svg>
     </div>
     <!-- ===== EDUCATION ===== -->
-    <section id="edu"><svg class="sfish sf1" viewBox="-14 -14 28 26" aria-hidden="true"><path d="M0.0 -13.0 L3.2 -4.4 L12.4 -4.0 L5.2 1.7 L7.6 10.5 L0.0 5.5 L-7.6 10.5 L-5.2 1.7 L-12.4 -4.0 L-3.2 -4.4Z" fill="#ef8a2b" stroke="#13324d" stroke-width="2" stroke-linejoin="round"/><g fill="#fff" opacity=".6"><circle cy="-6" r="1"/><circle cx="-5" cy="-1" r="1"/><circle cx="5" cy="-1" r="1"/></g></svg><svg class="sfish sf2" viewBox="-14 -14 28 26" aria-hidden="true"><path d="M0.0 -13.0 L3.2 -4.4 L12.4 -4.0 L5.2 1.7 L7.6 10.5 L0.0 5.5 L-7.6 10.5 L-5.2 1.7 L-12.4 -4.0 L-3.2 -4.4Z" fill="#f7c65c" stroke="#13324d" stroke-width="2" stroke-linejoin="round"/><g fill="#fff" opacity=".6"><circle cy="-6" r="1"/><circle cx="-5" cy="-1" r="1"/><circle cx="5" cy="-1" r="1"/></g></svg><svg class="crab" viewBox="-24 -26 48 38" aria-hidden="true"><g
+    <section id="edu"><button type="button" class="hbug hb hb3" data-bug="3" aria-label="Hidden bug"><svg viewBox="-14 -14 28 28" width="22" height="22" style="transform:rotate(-30deg)" aria-hidden="true"><g stroke="#13324d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 -2l-5-3M-5 2l-5 1M-4 5l-4 4M5 -2l5-3M5 2l5 1M4 5l4 4M-2 -8l-3-4M2 -8l3-4" fill="none"/><ellipse cy="1" rx="7" ry="8" fill="#d8392b"/><path d="M0 -7V9" fill="none"/><circle cy="-7" r="4" fill="#13324d"/><circle cx="-3.5" cy="0" r="1.4" fill="#13324d" stroke="none"/><circle cx="3.5" cy="3" r="1.4" fill="#13324d" stroke="none"/></g></svg></button><svg class="sfish sf1" viewBox="-14 -14 28 26" aria-hidden="true"><path d="M0.0 -13.0 L3.2 -4.4 L12.4 -4.0 L5.2 1.7 L7.6 10.5 L0.0 5.5 L-7.6 10.5 L-5.2 1.7 L-12.4 -4.0 L-3.2 -4.4Z" fill="#ef8a2b" stroke="#13324d" stroke-width="2" stroke-linejoin="round"/><g fill="#fff" opacity=".6"><circle cy="-6" r="1"/><circle cx="-5" cy="-1" r="1"/><circle cx="5" cy="-1" r="1"/></g></svg><svg class="sfish sf2" viewBox="-14 -14 28 26" aria-hidden="true"><path d="M0.0 -13.0 L3.2 -4.4 L12.4 -4.0 L5.2 1.7 L7.6 10.5 L0.0 5.5 L-7.6 10.5 L-5.2 1.7 L-12.4 -4.0 L-3.2 -4.4Z" fill="#f7c65c" stroke="#13324d" stroke-width="2" stroke-linejoin="round"/><g fill="#fff" opacity=".6"><circle cy="-6" r="1"/><circle cx="-5" cy="-1" r="1"/><circle cx="5" cy="-1" r="1"/></g></svg><svg class="crab" viewBox="-24 -26 48 38" aria-hidden="true"><g
           
           stroke="#13324d"
           stroke-linecap="round"
@@ -1746,7 +1771,8 @@ Running 67 tests using 6 workers
       </div>
     </section>
 
-    <footer>
+    <div class="bughunt" id="bughunt" aria-live="polite"><span class="bh-ic">🐞</span><span class="bh-t">Find the 3 hidden bugs</span><b id="bhCount">0/3</b></div>
+<footer>
       <div class="wrap">
         <span>© 2026 Tran Viet Quang</span>
         <span>Built with HTML, CSS, JavaScript and SVG</span>
@@ -1754,5 +1780,26 @@ Running 67 tests using 6 workers
     </footer>
 
     <script src="script.js"></script>
-  </body>
+  <style>
+.hbug{cursor:pointer;outline:none}
+.hbug:focus-visible{outline:3px solid #f7c65c;outline-offset:2px}
+.map .hbug:hover g{transform:scale(1.15)}
+.hb{position:absolute;z-index:5;border:0;background:none;padding:6px;line-height:0;border-radius:50%}
+.hb:hover svg{transform:scale(1.2)!important}
+.hb2{top:150px;right:3%}
+.hb3{bottom:60px;right:14%}
+.hbug.found{pointer-events:none;animation:caught .6s ease-out forwards}
+@keyframes caught{50%{transform:scale(1.6)}100%{opacity:0;transform:scale(.2)}}
+.map .hbug.found{animation:none;opacity:0;transition:opacity .4s}
+.bughunt{position:fixed;left:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:8px;background:#fffaf0;border:3px solid #13324d;border-radius:999px;padding:6px 14px;font:600 14px Outfit,sans-serif;color:#13324d;box-shadow:0 5px 0 rgba(19,50,77,.18)}
+.bughunt b{background:#13324d;color:#fff;border-radius:999px;padding:1px 9px;font-size:13px}
+.bughunt.done{background:#f7c65c}@media(min-width:641px){.bughunt .bh-t{white-space:nowrap}}
+.bughunt.pop{animation:bhpop .4s ease-out}@keyframes bhpop{50%{transform:scale(1.08)}}
+@media(max-width:640px){.bughunt .bh-t{display:none}.bughunt{padding:6px 10px}.hb2{top:110px}}
+@media(prefers-reduced-motion:reduce){.hbug.found,.bughunt.pop{animation:none}.hbug.found{opacity:0}}
+</style><script>(()=>{const found=new Set(),box=document.getElementById('bughunt'),cnt=document.getElementById('bhCount'),txt=box.querySelector('.bh-t');
+function catchBug(el){const n=el.dataset.bug;if(found.has(n))return;found.add(n);el.classList.add('found');el.setAttribute('aria-hidden','true');el.tabIndex=-1;cnt.textContent=found.size+'/3';box.classList.remove('pop');void box.offsetWidth;box.classList.add('pop');
+if(found.size===3){box.classList.add('done');txt.textContent="All bugs caught! You'd make a good tester too";txt.style.display='inline'}else{txt.textContent='Bug caught! Keep looking'}}
+document.querySelectorAll('.hbug').forEach(el=>{el.addEventListener('click',()=>catchBug(el));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();catchBug(el)}})})})()</script>
+</body>
 </html>
