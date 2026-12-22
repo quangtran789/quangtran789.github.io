@@ -161,9 +161,9 @@ const projects = [
     cat: "auto",
     where: "Personal project · 2025",
     title: "Automation Testing Framework – E-commerce",
-    desc: "UI automation for a demo e-commerce website.",
+    desc: "UI automation for an e-commerce website (a bakery shop).",
     points: [
-      "Wrote Selenium WebDriver (Node.js) scripts for login, search, cart and checkout.",
+      "Wrote 20 Selenium WebDriver (Node.js) tests for login, register, logout, product listing and add to cart.",
       "Organized reusable tests with Mocha & Chai; used XPath and CSS selectors.",
       "Made HTML reports with Mochawesome.",
     ],
