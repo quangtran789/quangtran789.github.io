@@ -1303,6 +1303,12 @@ footer .wrap {
 }
 
 
-/* "Next stop" trên đầu trang: link sang trang mục tiêu */
-.pl.goalsLink { text-decoration: none; color: inherit; }
-.pl.goalsLink:hover { background: var(--yellow); }
+
+/* Lối đi bí mật: núi xa trên bản đồ dẫn sang trang mục tiêu */
+.secret { cursor: pointer; }
+.secret .glint { opacity: 0; transform-box: fill-box; transform-origin: center; animation: glint 7s ease-in-out infinite; }
+@keyframes glint { 0%, 86%, 100% { opacity: 0; transform: scale(.4) rotate(0); } 92% { opacity: 1; transform: scale(1) rotate(45deg); } }
+.secret:hover .cap, .secret:focus-visible .cap { fill: #fff3c4; }
+.secret:hover .glint, .secret:focus-visible .glint { animation: none; opacity: 1; }
+.secret:focus-visible { outline: 3px dashed var(--red); }
+@media (prefers-reduced-motion: reduce) { .secret .glint { animation: none; } }

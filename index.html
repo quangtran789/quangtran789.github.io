@@ -81,7 +81,7 @@
           <span class="pl done">2026 · Mebisoft</span>
           <span class="ar" aria-hidden="true">→</span>
           <span class="last">
-            <a class="pl goalsLink" href="goals.html" title="See my goals">Next stop →</a
+            <span class="pl">Next stop</span
             ><span class="dots" aria-hidden="true">···</span>
           </span>
         </div>
@@ -141,11 +141,17 @@
             <path d="M780 250 q10 -10 20 0 q10 -10 20 0" />
           </g>
           <!-- Núi xa: chân kéo dài xuống tới đồi -->
-          <path d="M1010 470 L1150 170 L1290 470 Z" fill="#9fcfd0" />
-          <path
-            d="M1150 170 L1127 220 L1145 210 L1157 226 L1172 212 Z"
-            fill="#fff"
-          />
+          <!-- Lối đi bí mật: bấm vào núi xa để mở trang mục tiêu (goals.html) -->
+          <a class="secret" href="goals.html" aria-label="A hidden trail: the climb ahead">
+            <title>Psst… a hidden trail</title>
+            <path d="M1010 470 L1150 170 L1290 470 Z" fill="#9fcfd0" />
+            <path
+              class="cap"
+              d="M1150 170 L1127 220 L1145 210 L1157 226 L1172 212 Z"
+              fill="#fff"
+            />
+            <path class="glint" d="M1150 150 L1153 160 L1163 163 L1153 166 L1150 176 L1147 166 L1137 163 L1147 160 Z" fill="#fff" />
+          </a>
 
           <!-- Dãy đồi nhạt phía sau -->
           <path
