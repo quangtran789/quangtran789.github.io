@@ -1,0 +1,1738 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tran Viet Quang - QC Journey</title>
+    <meta
+      name="description"
+      content="Portfolio of Tran Viet Quang, a QA/QC Engineer (Fresher) in Ho Chi Minh City: manual, API and AI testing, with basic Playwright automation."
+    />
+    <link rel="icon" href="images/me.jpg" />
+    <meta property="og:title" content="Tran Viet Quang – QC Journey" />
+    <meta
+      property="og:description"
+      content="QA/QC Engineer (Fresher) · Manual, API and AI testing · Ho Chi Minh City"
+    />
+    <meta
+      property="og:image"
+      content="https://quangtran789.github.io/images/me.jpg"
+    />
+    <meta property="og:url" content="https://quangtran789.github.io" />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="navbar">
+        <a href="#top" class="brand">
+          <img src="images/me.jpg" alt="" width="34" height="34" />
+          <span>Tran Viet Quang</span>
+        </a>
+        <div class="links">
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a
+            href="TranVietQuang_QC.pdf"
+            download="TranVietQuang_QC.pdf"
+            class="cv"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
+            </svg>
+            Download CV
+          </a>
+          <a href="#contact" class="cta">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <div class="intro">
+        <h1>Quang's QC <i>journey</i></h1>
+        <p>
+          Hi, I'm Quang, a QA/QC Engineer (Fresher) in Ho Chi Minh City. This
+          map shows my road so far. Tap a stop to see what I did there.
+        </p>
+        <div class="stat">
+          <span><b>~1 year</b> of testing experience</span>
+        </div>
+        <div class="chain">
+          <span class="pl done">2025 · Bewell</span>
+          <span class="ar" aria-hidden="true">→</span>
+          <span class="pl done">2026 · Rainscales</span>
+          <span class="ar" aria-hidden="true">→</span>
+          <span class="pl done">2026 · Mebisoft</span>
+          <span class="ar" aria-hidden="true">→</span>
+          <span class="last">
+            <span class="pl">Next stop</span
+            ><span class="dots" aria-hidden="true">···</span>
+          </span>
+        </div>
+      </div>
+      <p class="swipe">Swipe the map sideways to see the whole road →</p>
+      <div class="mapbox">
+        <svg
+          class="map"
+          viewBox="0 -90 1200 750"
+          preserveAspectRatio="xMidYMax slice"
+          role="group"
+          aria-label="Illustrated trail map of my career"
+        >
+          <!-- Mẫu hoa văn: định nghĩa 1 lần, dùng nhiều lần -->
+          <defs>
+            <clipPath id="avatarClip"><circle r="30" /></clipPath>
+            <pattern
+              id="dots"
+              width="16"
+              height="16"
+              patternUnits="userSpaceOnUse"
+            >
+              <circle cx="4" cy="4" r="1.8" fill="#f3a86a" />
+            </pattern>
+            <pattern
+              id="stripe"
+              width="12"
+              height="12"
+              patternUnits="userSpaceOnUse"
+              patternTransform="rotate(35)"
+            >
+              <rect width="5" height="12" fill="#fff" opacity=".18" />
+            </pattern>
+            <pattern
+              id="dots2"
+              width="14"
+              height="14"
+              patternUnits="userSpaceOnUse"
+            >
+              <circle cx="3" cy="3" r="1.6" fill="#fff" opacity=".55" />
+            </pattern>
+          </defs>
+
+          <!-- 1. Bầu trời + chấm bi bên phải -->
+          <rect x="0" y="-90" width="1200" height="750" fill="#fcefd2" />
+          <rect x="560" y="-90" width="640" height="510" fill="url(#dots)" />
+
+          <!-- 2. Chim (đường cong) -->
+          <g
+            fill="none"
+            stroke="#2f9c9a"
+            stroke-width="4"
+            stroke-linecap="round"
+          >
+            <path d="M640 200 q10 -10 20 0 q10 -10 20 0" />
+            <path d="M720 165 q10 -10 20 0 q10 -10 20 0" />
+            <path d="M780 250 q10 -10 20 0 q10 -10 20 0" />
+          </g>
+          <!-- Núi xa: chân kéo dài xuống tới đồi -->
+          <path d="M1010 470 L1150 170 L1290 470 Z" fill="#9fcfd0" />
+          <path
+            d="M1150 170 L1127 220 L1145 210 L1157 226 L1172 212 Z"
+            fill="#fff"
+          />
+
+          <!-- Dãy đồi nhạt phía sau -->
+          <path
+            d="M860 470 C940 420 1020 400 1090 395 S1170 370 1200 362 V520 H860 Z"
+            fill="#b9dcd8"
+          />
+
+          <!-- Cây thông nhỏ ở xa -->
+          <g fill="#7fbcbc">
+            <path d="M1105 400 l10 -26 l10 26 z" />
+            <path d="M1125 404 l8 -20 l8 20 z" />
+            <path d="M1180 386 l10 -26 l10 26 z" />
+          </g>
+
+          <!-- 3. Mặt trời: 2 hình tròn chồng lên nhau -->
+          <circle cx="800" cy="210" r="64" fill="#ef8a2b" />
+          <circle
+            cx="800"
+            cy="210"
+            r="46"
+            fill="#d8392b"
+            stroke="#fff"
+            stroke-width="5"
+          />
+
+          <!-- 4. Mây -->
+          <path
+            d="M700 300 a22 22 0 0 1 40 -10 a18 18 0 0 1 30 14 h-76 z"
+            fill="#fff"
+          />
+
+          <!-- 5. Núi lớn + tuyết trên đỉnh -->
+          <path d="M820 520 L1010 230 L1200 470 V520 Z" fill="#13324d" />
+          <path
+            d="M1010 230 L960 306 L990 292 L1012 316 L1036 290 L1060 300 Z"
+            fill="#fff"
+          />
+
+          <!-- 6. Núi nhỏ phía trước -->
+          <path d="M690 520 L840 330 L990 520 Z" fill="#2e6e8e" />
+
+          <!-- 7. Các lớp đồi: vẽ từ xa tới gần, lớp sau đè lên lớp trước -->
+          <path
+            d="M0 450 C160 380 300 420 420 400 S700 360 860 420 S1100 430 1200 400 V660 H0 Z"
+            fill="#5ec2bf"
+          />
+          <path
+            d="M0 450 C160 380 300 420 420 400 S700 360 860 420 S1100 430 1200 400 V660 H0 Z"
+            fill="url(#dots2)"
+          />
+          <path
+            d="M0 540 C200 480 380 520 560 500 S900 470 1200 510 V660 H0 Z"
+            fill="#f7c65c"
+          />
+          <path
+            d="M0 540 C200 480 380 520 560 500 S900 470 1200 510 V660 H0 Z"
+            fill="url(#stripe)"
+          />
+          <path
+            d="M0 590 C220 560 420 600 640 580 S1000 560 1200 590 V660 H0 Z"
+            fill="#ef8a2b"
+          />
+          <path
+            d="M0 590 C220 560 420 600 640 580 S1000 560 1200 590 V660 H0 Z"
+            fill="url(#stripe)"
+          />
+
+          <!-- 8. Biển + sóng -->
+          <path d="M0 630C300 620 600 640 1200 625V662H0Z" fill="#3d9fc6" />
+          <path
+            d="M0 630C300 620 600 640 1200 625"
+            fill="none"
+            stroke="#fff"
+            stroke-width="3.5"
+          />
+          <path
+            d="M0 638C300 628 600 648 1200 633"
+            fill="none"
+            stroke="#7cc3e0"
+            stroke-width="5"
+            opacity=".9"
+          />
+          <path
+            d="M0 662V650Q25 640 50 650T100 650Q125 640 150 650T200 650Q225 640 250 650T300 650Q325 640 350 650T400 650Q425 640 450 650T500 650Q525 640 550 650T600 650Q625 640 650 650T700 650Q725 640 750 650T800 650Q825 640 850 650T900 650Q925 640 950 650T1000 650Q1025 640 1050 650T1100 650Q1125 640 1150 650T1200 650V662Z"
+            style="fill: var(--paper)"
+          />
+          
+
+          <g id="deco"></g>
+          <path
+            id="road"
+            d="M90 600 C200 610 250 520 360 520 S520 560 610 520 S720 440 800 455 S900 430 950 370 S990 300 1010 232"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="40"
+            stroke-linecap="round"
+          />
+          <!-- Lớp 2: mặt đường trắng -->
+          <path
+            d="M90 600 C200 610 250 520 360 520 S520 560 610 520 S720 440 800 455 S900 430 950 370 S990 300 1010 232"
+            fill="none"
+            stroke="#fff"
+            stroke-width="30"
+            stroke-linecap="round"
+          />
+          <!-- Lớp 3: đoạn đỏ = đoạn đường đã đi (72%) -->
+          <path
+            d="M90 600 C200 610 250 520 360 520 S520 560 610 520 S720 440 800 455 S900 430 950 370 S990 300 1010 232"
+            pathLength="100"
+            stroke-dasharray="72 100"
+            fill="none"
+            stroke="#d8392b"
+            stroke-width="30"
+            stroke-linecap="round"
+          />
+          <!-- Lớp 4: vạch kẻ đứt ở giữa đường -->
+          <path
+            d="M90 600 C200 610 250 520 360 520 S520 560 610 520 S720 440 800 455 S900 430 950 370 S990 300 1010 232"
+            pathLength="100"
+            stroke-dasharray=".8 2.4"
+            fill="none"
+            stroke="#fff"
+            stroke-width="3"
+            opacity=".85"
+          />
+
+          <!-- Cờ trên đỉnh núi (không chặn click) -->
+          <g style="pointer-events: none">
+            <line
+              x1="1010"
+              y1="232"
+              x2="1010"
+              y2="160"
+              stroke="#13324d"
+              stroke-width="5"
+            />
+            <path d="M1012 160 L1056 174 L1012 190 Z" fill="#d8392b" />
+          </g>
+
+          <!-- Con đường đi tiếp: nét đứt, mờ dần -->
+          <path
+            d="M1010 232 C1040 200 1080 215 1110 200 S1140 180 1150 172"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="5"
+            stroke-dasharray="6 10"
+            stroke-linecap="round"
+            opacity=".55"
+            style="pointer-events: none"
+          />
+
+          <!-- Nhóm rỗng: JS sẽ vẽ các điểm dừng vào đây (CHỈ 1 LẦN) -->
+          <g id="stops"></g>
+        </svg>
+      </div>
+
+      <div class="pop" id="pop"></div>
+      <div class="hint">Tap a stop on the road</div>
+    </header>
+    <section id="experience"><svg class="xsign" viewBox="0 0 150 170" aria-hidden="true"><g stroke="#13324d" stroke-width="3" stroke-linejoin="round"><rect x="68" y="20" width="12" height="148" rx="3" fill="#a5642c"/><path d="M28 30H116L134 48L116 66H28Z" fill="#d8392b"/><path d="M122 84H34L16 102L34 120H122Z" fill="#fffaf0"/></g><text x="76" y="54" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="17" fill="#fff" letter-spacing="1">NOW</text><text x="74" y="108" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="17" fill="#13324d" letter-spacing="1">2025</text><path d="M40 168h68" stroke="#13324d" stroke-width="3" stroke-linecap="round"/><g fill="#2f8f6b"><path d="M52 168q-4-14 4-20q2 10-4 20z"/><path d="M96 168q6-12 0-20q-6 10 0 20z"/></g></svg>
+      <div class="wrap">
+        <h2>Experience</h2>
+        <ol class="tl" id="jobs"></ol>
+      </div>
+    </section>
+
+    <section id="projects">
+      <svg
+        class="wave"
+        viewBox="0 0 1200 40"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 40V20Q50 0 100 20T200 20T300 20T400 20T500 20T600 20T700 20T800 20T900 20T1000 20T1100 20T1200 20V40Z"
+          fill="#fcefd2"
+        />
+      </svg>
+      <div class="wrap">
+        <div class="phead">
+          <h2>Projects</h2>
+          <div
+            class="filters"
+            id="pf"
+            role="group"
+            aria-label="Filter projects"
+          ></div>
+        </div>
+        <div class="grid" id="pjs"></div>
+      </div>
+    </section>
+
+    <section id="samples"><svg class="wave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40V20Q50 0 100 20T200 20T300 20T400 20T500 20T600 20T700 20T800 20T900 20T1000 20T1100 20T1200 20V40Z" style="fill:var(--paper)"/></svg><div class="wrap">
+<div class="shead"><h2>Sample work</h2><span class="wip"><i></i>In progress · still adding tests</span></div>
+<p class="note">From my OrangeHRM Playwright project, last run on 22 Dec 2026.</p>
+<div class="term" aria-label="Last test run: 67 passed in 49.1 seconds"><div class="tbar"><i style="background:#d8392b"></i><i style="background:#f7c65c"></i><i style="background:#5ec2bf"></i><span>Terminal</span></div><pre><span class="pr">$</span> npx playwright test
+Running 67 tests using 6 workers
+<span class="ok">✓</span> TC01 Login with Admin
+<span class="kb">✘</span> TC14 Known bug #3
+<span class="ok">  67 passed (49.1s)</span><span class="cur"></span></pre></div>
+<div class="stabs" role="tablist">
+<button role="tab" aria-selected="true" data-p="rep">Test report</button>
+<button role="tab" aria-selected="false" data-p="bug">Bug report</button>
+<button role="tab" aria-selected="false" data-p="tc">Test cases</button>
+</div>
+
+<div class="spanel" id="p-rep">
+<article class="rep">
+<div class="thead"><div><b>TEST REPORT · OrangeHRM (open-source HR system)</b><h3>Automation test run: Login, Logout, Dashboard and PIM</h3></div>
+<div class="tchips"><span class="wipc">In progress</span><span>Playwright + TypeScript</span><span>Chromium</span></div></div>
+<div class="kpis">
+<div><b>66</b><span>automated tests</span></div>
+<div><b>63</b><span>passed</span></div>
+<div><b>0</b><span>unexpected failures</span></div>
+<div><b>3</b><span>known bugs (expected to fail)</span></div>
+</div>
+<div class="tbody">
+<div><h4>Environment</h4><dl><dt>App</dt><dd>OrangeHRM (latest), self-hosted with Docker</dd><dt>Database</dt><dd>MariaDB 11</dd><dt>Browser</dt><dd>Chromium (Playwright)</dd><dt>Run date</dt><dd>22 Dec 2026 · 49 s, 6 workers</dd></dl></div>
+<div><h4>Scope (tests per module)</h4><div class="scope">
+<div class="bar"><span>Login</span><i style="width:87%"></i><b>28</b></div>
+<div class="bar"><span>PIM · Add Employee</span><i style="width:100%"></i><b>32</b></div>
+<div class="bar"><span>Logout</span><i style="width:10%"></i><b>3</b></div>
+<div class="bar"><span>PIM · Employee List</span><i style="width:7%"></i><b>2</b></div>
+<div class="bar"><span>Dashboard</span><i style="width:4%"></i><b>1</b></div>
+</div></div>
+<div class="full"><h4>Test types</h4><p>Functional (positive and negative), field validation, boundary (max length), security checks (SQL injection, XSS), session and logout, user role (ESS user cannot open Add Employee).</p></div>
+<div class="full"><h4>Bugs found</h4><ul class="bugl">
+<li><a class="iss" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/1" target="_blank" rel="noopener"><code>#1</code></a><em class="sv lo">Low</em><span>Add Employee: Confirm Password shows “Passwords do not match” instead of “Required” when all login fields are empty.</span></li>
+<li><a class="iss" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/2" target="_blank" rel="noopener"><code>#2</code></a><em class="sv lo">Low</em><span>Add Employee: spaces at the start and end of the name are not removed.</span></li>
+<li><a class="iss" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/3" target="_blank" rel="noopener"><code>#3</code></a><em class="sv md">Medium</em><span>Login: username does not check accents: “admìn” logs in as “Admin”.</span></li>
+</ul></div>
+<div class="full"><h4>Conclusion</h4><p>The tested features work as expected, apart from 3 bugs (2 Low, 1 Medium), all reported on GitHub. Main risks: tests run only on Chromium, and other OrangeHRM modules are not covered yet. Next, I plan to add more Employee List tests (search and filters) and run the suite on Firefox.</p></div>
+</div>
+</article>
+
+</div>
+
+<div class="spanel" id="p-bug" hidden>
+<div class="bsel" role="group" aria-label="Choose a bug"><button aria-pressed="true" data-b="bug1">#1 Confirm Password</button><button aria-pressed="false" data-b="bug2">#2 Name spaces</button><button aria-pressed="false" data-b="bug3">#3 Login accents</button></div>
+<article class="ticket" id="bug1">
+<div class="thead"><div><b>BUG #1 · OrangeHRM · PIM</b><h3>Confirm Password shows “Passwords do not match” instead of “Required” when login fields are empty</h3></div>
+<div class="tchips"><span class="sev">Severity: Low</span><a class="st" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/1" target="_blank" rel="noopener">Open on GitHub #1 ↗</a></div></div>
+<div class="tbody">
+<div><h4>Environment</h4><dl><dt>App</dt><dd>OrangeHRM (latest), Docker</dd><dt>Browser</dt><dd>Chromium</dd><dt>Found by</dt><dd>Automated test PIM24</dd></dl></div>
+<div><h4>Precondition</h4><p>Logged in as Admin.</p></div>
+<div class="full"><h4>Steps to reproduce</h4><ol><li>Go to <b>PIM → Add Employee</b>.</li><li>Enter First Name and Last Name.</li><li>Turn on <b>Create Login Details</b>.</li><li>Leave <b>Username</b>, <b>Password</b> and <b>Confirm Password</b> empty.</li><li>Click <b>Save</b>.</li></ol></div>
+<div class="exp"><h4>Expected result</h4><p>All 3 empty fields show “Required”. The employee is not saved.</p></div>
+<div class="act"><h4>Actual result</h4><p>Username and Password show “Required”, but Confirm Password shows “Passwords do not match”.</p></div>
+<div class="full"><h4>Evidence</h4><a href="images/bug1.jpg" target="_blank" rel="noopener"><img src="images/bug1.jpg" alt="Add Employee form: Username and Password show Required, Confirm Password shows Passwords do not match" style="display:block;width:100%;height:auto;border:2px solid #13324d;border-radius:10px"></a></div>
+</div></article>
+<article class="ticket" id="bug2" hidden>
+<div class="thead"><div><b>BUG #2 · OrangeHRM · PIM</b><h3>Spaces at the start and end of the employee name are not removed</h3></div>
+<div class="tchips"><span class="sev">Severity: Low</span><a class="st" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/2" target="_blank" rel="noopener">Open on GitHub #2 ↗</a></div></div>
+<div class="tbody">
+<div><h4>Environment</h4><dl><dt>App</dt><dd>OrangeHRM (latest), Docker</dd><dt>Browser</dt><dd>Chromium</dd><dt>Found by</dt><dd>Automated test PIM30</dd></dl></div>
+<div><h4>Precondition</h4><p>Logged in as Admin.</p></div>
+<div class="full"><h4>Steps to reproduce</h4><ol><li>Go to <b>PIM → Add Employee</b>.</li><li>Enter First Name with spaces before and after it, for example “&nbsp;Anna&nbsp;&nbsp;&nbsp;”.</li><li>Enter Last Name “Tester”.</li><li>Click <b>Save</b>.</li><li>Check <b>First Name</b> on the Personal Details page.</li></ol></div>
+<div class="exp"><h4>Expected result</h4><p>The name is saved without the extra spaces: “Anna”.</p></div>
+<div class="act"><h4>Actual result</h4><p>The name is saved with the spaces.</p></div>
+<div class="full shot"><i>🖼</i><span>Attachment: <span class="fill">[add a screenshot]</span></span></div>
+</div></article>
+<article class="ticket" id="bug3" hidden>
+<div class="thead"><div><b>BUG #3 · OrangeHRM · Login</b><h3>Username does not check accents: “admìn” logs in as “Admin”</h3></div>
+<div class="tchips"><span class="sev">Severity: Medium</span><a class="st" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/3" target="_blank" rel="noopener">Open on GitHub #3 ↗</a></div></div>
+<div class="tbody">
+<div><h4>Environment</h4><dl><dt>App</dt><dd>OrangeHRM (latest), Docker</dd><dt>Browser</dt><dd>Chromium (test), Edge (manual check)</dd><dt>Found by</dt><dd>Automated test TC14</dd></dl></div>
+<div><h4>Precondition</h4><p>Admin account exists. User is on the Login page.</p></div>
+<div class="full"><h4>Steps to reproduce</h4><ol><li>Open the <b>Login</b> page.</li><li>Enter username “admìn” (with an accent on the i).</li><li>Enter the correct Admin password.</li><li>Click <b>Login</b>.</li></ol></div>
+<div class="exp"><h4>Expected result</h4><p>Login fails with “Invalid credentials”.</p></div>
+<div class="act"><h4>Actual result</h4><p>Login works and the Admin Dashboard opens.</p></div>
+<div class="full shot"><i>▶</i><span>Evidence: <a href="https://jam.dev/c/e0c3ec70-41f7-4b88-8fd6-6ac109657b47" target="_blank" rel="noopener" style="color:#d8392b;font-weight:700">screen recording on Jam</a> (Edge, Windows 11, 22 Dec 2026)</span></div>
+</div></article>
+
+</div>
+<div class="spanel" id="p-tc" hidden>
+<div class="bsel tsel" role="group" aria-label="Choose a module"><button aria-pressed="true" data-t="tc-login">Login · 6 of 28</button><button aria-pressed="false" data-t="tc-pim">PIM · 6 of 32</button></div>
+<div id="tc-login"><p class="tcmeta"><span><b>Module:</b> Login</span><span><b>Run:</b> 22 Dec 2026</span><span><b>Result:</b> 28 of 28 as expected, 1 known bug</span></p><div class="tcwrap"><table class="tct"><thead><tr><th>ID</th><th>Title</th><th>Test data / steps</th><th>Expected result</th><th>Type</th><th>Result</th></tr></thead><tbody><tr><td>TC01</td><td>Login with a valid Admin account</td><td>Valid username and password → Login</td><td>Dashboard opens</td><td><span class="tp">Positive</span></td><td><span class="pass">Pass</span></td></tr><tr><td>TC02</td><td>Login fails with a wrong password</td><td>Valid username, wrong password</td><td>“Invalid credentials” message, stays on Login</td><td><span class="tp">Negative</span></td><td><span class="pass">Pass</span></td></tr><tr><td>TC03</td><td>Both fields empty</td><td>Leave username and password empty → Login</td><td>2 “Required” messages</td><td><span class="tp">Validation</span></td><td><span class="pass">Pass</span></td></tr><tr><td>TC14</td><td>Username with accent is rejected</td><td>Username “admìn”, valid password</td><td>“Invalid credentials” message</td><td><span class="tp">Negative</span></td><td><a class="known" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/3" target="_blank" rel="noopener">Known bug #3</a></td></tr><tr><td>TC22</td><td>SQL injection in username</td><td>Username <code>' OR '1'='1</code></td><td>Login fails, no access</td><td><span class="tp">Security</span></td><td><span class="pass">Pass</span></td></tr><tr><td>TC25</td><td>Cannot open Dashboard after logout</td><td>Logout → open Dashboard URL</td><td>Redirect to Login page</td><td><span class="tp">Session</span></td><td><span class="pass">Pass</span></td></tr></tbody></table></div></div>
+<div id="tc-pim" hidden><p class="tcmeta"><span><b>Module:</b> PIM · Add Employee</span><span><b>Run:</b> 22 Dec 2026</span><span><b>Result:</b> 32 of 32 as expected, 2 known bugs</span></p><div class="tcwrap"><table class="tct"><thead><tr><th>ID</th><th>Title</th><th>Test data / steps</th><th>Expected result</th><th>Type</th><th>Result</th></tr></thead><tbody><tr><td>PIM12</td><td>Disabled account cannot log in</td><td>Add employee with login, status Disabled → log in with it</td><td>“Account disabled” message</td><td><span class="tp">Negative</span></td><td><span class="pass">Pass</span></td></tr><tr><td>PIM19</td><td>Duplicate Employee Id is blocked</td><td>Add employee with Id X → add another with the same Id</td><td>“Employee Id already exists”, not saved</td><td><span class="tp">Validation</span></td><td><span class="pass">Pass</span></td></tr><tr><td>PIM22</td><td>Profile picture over 1MB</td><td>Upload an image larger than 1MB</td><td>“Attachment Size Exceeded” message</td><td><span class="tp">Boundary</span></td><td><span class="pass">Pass</span></td></tr><tr><td>PIM24</td><td>Empty login fields show Required</td><td>Turn on Create Login Details → leave all empty → Save</td><td>3 “Required” messages, not saved</td><td><span class="tp">Validation</span></td><td><a class="known" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/1" target="_blank" rel="noopener">Known bug #1</a></td></tr><tr><td>PIM30</td><td>Name spaces are trimmed</td><td>First Name with spaces before and after → Save</td><td>Name saved without the spaces</td><td><span class="tp">Negative</span></td><td><a class="known" href="https://github.com/quangtran789/orangehrm-playwright-automation/issues/2" target="_blank" rel="noopener">Known bug #2</a></td></tr><tr><td>PIM32</td><td>ESS user cannot open Add Employee</td><td>Admin creates an ESS user → ESS user opens the Add Employee URL</td><td>“Credential Required”, page is blocked</td><td><span class="tp">Role</span></td><td><span class="pass">Pass</span></td></tr></tbody></table></div></div>
+<p class="tcmeta" style="margin-top:12px"><span>All 66 tests are in the <a href="https://github.com/quangtran789/orangehrm-playwright-automation" target="_blank" rel="noopener" style="color:#d8392b;font-weight:700">GitHub repo ↗</a></span></p>
+</div></section>
+<section id="skills">
+      <!-- Mép trên dạng sóng -->
+      <svg
+        class="wave"
+        viewBox="0 0 1200 40"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 40 V20 Q50 0 100 20 T200 20 T300 20 T400 20 T500 20 T600 20 T700 20
+             T800 20 T900 20 T1000 20 T1100 20 T1200 20 V40 Z"
+          fill="#5ec2bf"
+        />
+      </svg>
+
+      <!-- Chim và mây trang trí -->
+      <svg class="deco-bird b1" viewBox="0 0 40 14" aria-hidden="true">
+        <path
+          d="M2 12 q9 -10 18 0 q9 -10 18 0"
+          fill="none"
+          stroke="#fff"
+          stroke-width="3"
+          stroke-linecap="round"
+        />
+      </svg>
+      <svg class="deco-bird b2" viewBox="0 0 40 14" aria-hidden="true">
+        <path
+          d="M2 12 q9 -10 18 0 q9 -10 18 0"
+          fill="none"
+          stroke="#fff"
+          stroke-width="3"
+          stroke-linecap="round"
+        />
+      </svg>
+      <svg class="deco-cloud" viewBox="0 0 80 30" aria-hidden="true">
+        <path
+          d="M6 28 a14 14 0 0 1 26 -8 a12 12 0 0 1 22 2 a10 10 0 0 1 20 6 z"
+          fill="#fff"
+          opacity=".85"
+        />
+      </svg>
+
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="sk" id="sk"></div>
+      </div>
+    </section>
+    <div class="sea" aria-hidden="true">
+      <svg
+        viewBox="0 0 1200 220"
+        preserveAspectRatio="xMidYMid slice"
+        overflow="visible"
+      >
+        <path
+          d="M0 10Q60.0 -4 120.0 10T240 10T360 10T480 10T600 10T720 10T840 10T960 10T1080 10T1200 10T1320 10T1440 10V220H-60Z"
+          fill="#7cc3e0"
+        />
+        <path
+          d="M0 10Q60.0 -4 120.0 10T240 10T360 10T480 10T600 10T720 10T840 10T960 10T1080 10T1200 10T1320 10T1440 10"
+          fill="none"
+          stroke="#fff"
+          stroke-width="3.5"
+          stroke-linecap="round"
+        />
+        <path
+          d="M-60 24Q-15.0 14 30.0 24T120 24T210 24T300 24T390 24T480 24T570 24T660 24T750 24T840 24T930 24T1020 24T1110 24T1200 24T1290 24T1380 24V220H-60Z"
+          fill="#3d9fc6"
+        />
+        <path
+          d="M0 110Q150 100 300 110T600 110T900 110T1200 110V220H0Z"
+          fill="#2f87b3"
+        />
+        <path
+          d="M0 160Q150 150 300 160T600 160T900 160T1200 160V220H0Z"
+          fill="#236f9c"
+        />
+
+        <path
+          d="M70 220q-12-21 0-38q12-18 0-32"
+          fill="none"
+          stroke="#2a8a6e"
+          stroke-width="7"
+          stroke-linecap="round"
+        />
+        <path
+          d="M94 220q-12-16 0-29q12-13 0-23"
+          fill="none"
+          stroke="#3aa07c"
+          stroke-width="7"
+          stroke-linecap="round"
+        />
+        <path
+          d="M1130 220q-12-24 0-44q12-20 0-36"
+          fill="none"
+          stroke="#2a8a6e"
+          stroke-width="7"
+          stroke-linecap="round"
+        />
+        <path
+          d="M1154 220q-12-17 0-31q12-14 0-25"
+          fill="none"
+          stroke="#3aa07c"
+          stroke-width="7"
+          stroke-linecap="round"
+        />
+        <path
+          d="M860 220q-12-14 0-25q12-12 0-21"
+          fill="none"
+          stroke="#3aa07c"
+          stroke-width="7"
+          stroke-linecap="round"
+        />
+        <g
+          transform="translate(140 146) scale(1.05 1.05)"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <path
+            d="M-18 0L-31 -11Q-27 0 -31 11Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-4 -10Q4 -21 12 -10Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path d="M-17 3C-8 12 12 12 19 3Z" fill="#fff3c4" />
+          <path
+            d="M-6 -11Q-10 0 -6 11M2 -12Q-2 0 2 12"
+            fill="none"
+            stroke="#ef8a2b"
+            stroke-width="3"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M4 4q6 2 8 7q-6-1-8-7z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="1.6"
+          />
+          <circle
+            cx="13"
+            cy="-3"
+            r="3.6"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+          <circle cx="14" cy="-3" r="1.8" fill="#13324d" />
+          <circle cx="14.6" cy="-3.8" r=".6" fill="#fff" />
+          <path
+            d="M20 2q-2 2-4 1"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+        </g>
+        <g
+          transform="translate(1012 166) scale(-1 1)"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <path
+            d="M-18 0L-31 -11Q-27 0 -31 11Z"
+            fill="#d8392b"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-4 -10Q4 -21 12 -10Z"
+            fill="#d8392b"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="#d8392b"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path d="M-17 3C-8 12 12 12 19 3Z" fill="#f3a86a" />
+          <path
+            d="M-6 -11Q-10 0 -6 11M2 -12Q-2 0 2 12"
+            fill="none"
+            stroke="#fff"
+            stroke-width="3"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M4 4q6 2 8 7q-6-1-8-7z"
+            fill="#d8392b"
+            stroke="#13324d"
+            stroke-width="1.6"
+          />
+          <circle
+            cx="13"
+            cy="-3"
+            r="3.6"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+          <circle cx="14" cy="-3" r="1.8" fill="#13324d" />
+          <circle cx="14.6" cy="-3.8" r=".6" fill="#fff" />
+          <path
+            d="M20 2q-2 2-4 1"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+        </g>
+        <g
+          transform="translate(1060 192) scale(0.8 0.8)"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <path
+            d="M-18 0L-31 -11Q-27 0 -31 11Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-4 -10Q4 -21 12 -10Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path d="M-17 3C-8 12 12 12 19 3Z" fill="#fff3c4" />
+          <path
+            d="M-6 -11Q-10 0 -6 11M2 -12Q-2 0 2 12"
+            fill="none"
+            stroke="#ef8a2b"
+            stroke-width="3"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M4 4q6 2 8 7q-6-1-8-7z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="1.6"
+          />
+          <circle
+            cx="13"
+            cy="-3"
+            r="3.6"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+          <circle cx="14" cy="-3" r="1.8" fill="#13324d" />
+          <circle cx="14.6" cy="-3.8" r=".6" fill="#fff" />
+          <path
+            d="M20 2q-2 2-4 1"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+        </g>
+        <g fill="#fff" opacity=".7">
+          <circle cx="160" cy="128" r="3" />
+          <circle cx="166" cy="118" r="2" />
+          <circle cx="994" cy="150" r="2.5" />
+          <circle cx="988" cy="140" r="1.8" />
+        </g>
+        <g
+          transform="translate(260 170) scale(1)"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <g stroke="#13324d" stroke-width="2.2">
+            <path d="M13.0 0.0L19.0 0.0" />
+            <path d="M11.3 6.5L16.5 9.5" />
+            <path d="M6.5 11.3L9.5 16.5" />
+            <path d="M-0.0 13.0L-0.0 19.0" />
+            <path d="M-6.5 11.3L-9.5 16.5" />
+            <path d="M-11.3 6.5L-16.5 9.5" />
+            <path d="M-13.0 -0.0L-19.0 -0.0" />
+            <path d="M-11.3 -6.5L-16.5 -9.5" />
+            <path d="M-6.5 -11.3L-9.5 -16.5" />
+            <path d="M0.0 -13.0L0.0 -19.0" />
+            <path d="M6.5 -11.3L9.5 -16.5" />
+            <path d="M11.3 -6.5L16.5 -9.5" />
+          </g>
+          <path
+            d="M-15 0l-9-7v14z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <circle r="15" fill="#f7c65c" stroke="#13324d" stroke-width="2.2" />
+          <path d="M-11 5q11 9 22 0" fill="#fff3c4" />
+          <g fill="#ef8a2b">
+            <circle cx="-5" cy="-7" r="1.8" />
+            <circle cx="1" cy="-10" r="1.6" />
+            <circle cx="-8" cy="-1" r="1.4" />
+          </g>
+          <circle
+            cx="6"
+            cy="-3"
+            r="4"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+          <circle cx="7" cy="-3" r="2" fill="#13324d" />
+          <circle cx="7.6" cy="-3.8" r=".7" fill="#fff" />
+          <ellipse
+            cx="14"
+            cy="4"
+            rx="2.4"
+            ry="2"
+            fill="#ef8a2b"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+          <path
+            d="M-2 4q4 5 8 2"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="1.6"
+          />
+        </g>
+        <g
+          transform="translate(760 176) scale(0.95 0.95)"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <path
+            d="M-2 -14Q-14 -34 -22 -30Q-14 -18 -10 -8Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-2 14Q-14 34 -22 30Q-14 18 -10 8Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-14 0l-10-8v16z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-14 0Q-6 -20 4 -18Q16 -8 18 0Q16 8 4 18Q-6 20 -14 0Z"
+            fill="#fcefd2"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path d="M-6 -14V14M2 -17V17" stroke="#13324d" stroke-width="3" />
+          <path
+            d="M-14 0Q-6 -20 4 -18Q16 -8 18 0Q16 8 4 18Q-6 20 -14 0Z"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <circle
+            cx="10"
+            cy="-3"
+            r="3.4"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.3"
+          />
+          <circle cx="10.8" cy="-3" r="1.7" fill="#13324d" />
+        </g>
+        <g
+          transform="translate(1112 118) scale(1)"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M-10 2q-4 10 2 18M-3 3q4 10-2 20M4 3q-4 10 2 19M11 2q4 9-1 16"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.8"
+          />
+          <path
+            d="M-15 2A15 15 0 0 1 15 2Q11 6 7.5 2Q3.75 6 0 2Q-3.75 6 -7.5 2Q-11 6 -15 2Z"
+            fill="#fff"
+            fill-opacity=".9"
+            stroke="#13324d"
+            stroke-width="2.2"
+          />
+          <path
+            d="M-8 -6q3-5 8-5"
+            fill="none"
+            stroke="#3d9fc6"
+            stroke-width="2.4"
+          />
+          <circle cx="-4" cy="-2" r="1.5" fill="#13324d" />
+          <circle cx="4" cy="-2" r="1.5" fill="#13324d" />
+          <path
+            d="M-2 1q2 2 4 0"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.2"
+          />
+          <circle cx="-8" cy="0" r="1.4" fill="#f3a86a" />
+          <circle cx="8" cy="0" r="1.4" fill="#f3a86a" />
+        </g>
+        <g
+          transform="translate(620 208) scale(0.95)"
+          stroke="#13324d"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M-10 4l-7 5M-11 0l-9 2M10 4l7 5M11 0l9 2"
+            fill="none"
+            stroke-width="2.2"
+          />
+          <path d="M-9 -6l-6-8M9 -6l6-8" fill="none" stroke-width="2.2" />
+          <path
+            d="M-15 -14q-8-2-6-8q4 2 8 0q2 5-2 8z"
+            fill="#d8392b"
+            stroke-width="1.8"
+          />
+          <path
+            d="M15 -14q8-2 6-8q-4 2-8 0q-2 5 2 8z"
+            fill="#d8392b"
+            stroke-width="1.8"
+          />
+          <path
+            d="M-13 2Q-13 -10 0 -10Q13 -10 13 2Q0 8 -13 2Z"
+            fill="#d8392b"
+            stroke-width="2.2"
+          />
+          <path d="M-4 -10v-5M4 -10v-5" fill="none" stroke-width="1.8" />
+          <circle cx="-4" cy="-16" r="2.4" fill="#fff" stroke-width="1.3" />
+          <circle cx="4" cy="-16" r="2.4" fill="#fff" stroke-width="1.3" />
+          <circle cx="-4" cy="-16" r="1" fill="#13324d" stroke="none" />
+          <circle cx="4" cy="-16" r="1" fill="#13324d" stroke="none" />
+          <path d="M-3 -3q3 2 6 0" fill="none" stroke-width="1.4" />
+        </g>
+        <g transform="translate(330 212) rotate(12) scale(0.9)">
+          <path
+            d="M0.0 -13.0 L3.2 -4.4 L12.4 -4.0 L5.2 1.7 L7.6 10.5 L0.0 5.5 L-7.6 10.5 L-5.2 1.7 L-12.4 -4.0 L-3.2 -4.4Z"
+            fill="#ef8a2b"
+            stroke="#13324d"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+          <g fill="#fff" opacity=".6">
+            <circle cy="-6" r="1" />
+            <circle cx="-5" cy="-1" r="1" />
+            <circle cx="5" cy="-1" r="1" />
+          </g>
+        </g>
+        <g transform="translate(1010 214) rotate(-10) scale(0.8)">
+          <path
+            d="M0.0 -13.0 L3.2 -4.4 L12.4 -4.0 L5.2 1.7 L7.6 10.5 L0.0 5.5 L-7.6 10.5 L-5.2 1.7 L-12.4 -4.0 L-3.2 -4.4Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+          <g fill="#fff" opacity=".6">
+            <circle cy="-6" r="1" />
+            <circle cx="-5" cy="-1" r="1" />
+            <circle cx="5" cy="-1" r="1" />
+          </g>
+        </g>
+        <g
+          transform="translate(668 136) scale(-0.8 0.8)"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <path
+            d="M-18 0L-31 -11Q-27 0 -31 11Z"
+            fill="#ef8a2b"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-4 -10Q4 -21 12 -10Z"
+            fill="#ef8a2b"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="#ef8a2b"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path d="M-17 3C-8 12 12 12 19 3Z" fill="#f3a86a" />
+          <path
+            d="M-6 -11Q-10 0 -6 11M2 -12Q-2 0 2 12"
+            fill="none"
+            stroke="#fff"
+            stroke-width="3.6"
+          />
+          <path
+            d="M-20 0C-11 -15 13 -15 22 0C13 15 -11 15 -20 0Z"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path
+            d="M4 4q6 2 8 7q-6-1-8-7z"
+            fill="#ef8a2b"
+            stroke="#13324d"
+            stroke-width="1.6"
+          />
+          <circle
+            cx="13"
+            cy="-3"
+            r="3.6"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+          <circle cx="14" cy="-3" r="1.8" fill="#13324d" />
+          <circle cx="14.6" cy="-3.8" r=".6" fill="#fff" />
+          <path
+            d="M20 2q-2 2-4 1"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.4"
+          />
+        </g>
+        <g
+          transform="translate(560 2)"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        >
+          <path
+            d="M-52 -2H52L38 16H-40Z"
+            fill="#13324d"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <path d="M-48 3H48" stroke="#d8392b" stroke-width="4" />
+          <rect
+            x="-30"
+            y="-14"
+            width="22"
+            height="12"
+            rx="2"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="2"
+          />
+          <rect x="-25" y="-11" width="6" height="6" fill="#3d9fc6" />
+          <line
+            x1="4"
+            y1="-2"
+            x2="4"
+            y2="-70"
+            stroke="#13324d"
+            stroke-width="3.5"
+          />
+          <path
+            d="M8 -64V-6H46Z"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="2.5"
+          />
+          <path
+            d="M0 -54V-6H-24Z"
+            fill="#fcefd2"
+            stroke="#13324d"
+            stroke-width="2.5"
+          />
+          <path
+            d="M5 -70l16 5-16 5Z"
+            fill="#d8392b"
+            stroke="#13324d"
+            stroke-width="1.5"
+          />
+          <g transform="translate(10.34 -12) scale(1.25)"><path d="M12.5625 4.359375 8.00390625 0.0H4.125L1.0078125 -3.10546875V-12.4453125L4.125 -15.55078125H8.12109375V-12.4453125H6.1875V-3.10546875H10.2890625L15.33984375 1.6640625ZM13.8046875 -0.84375 10.86328125 -3.5625V-12.4453125H8.91796875V-15.55078125H12.9375L16.04296875 -12.4453125V-3.10546875Z" fill="#d8392b" stroke="#13324d" stroke-width="1.2" paint-order="stroke" stroke-linejoin="round"/></g>
+          <text x="-1" y="13.5" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="7.5" letter-spacing="1.6" fill="#fcefd2" stroke="none">TESTER</text>
+        </g>
+        <defs>
+          <pattern
+            id="mesh"
+            width="12"
+            height="12"
+            patternUnits="userSpaceOnUse"
+            patternTransform="rotate(45)"
+          >
+            <path
+              d="M0 0H12M0 0V12"
+              stroke="#13324d"
+              stroke-width="1.3"
+              opacity=".55"
+            />
+          </pattern>
+          <clipPath id="netClip">
+            <path
+              d="M380 120Q330 168 362 206Q432 226 496 178L500 150Q440 112 380 120Z"
+            />
+          </clipPath>
+        </defs>
+        <path
+          d="M512 10C470 50 420 96 380 120M516 14C512 60 506 110 500 150"
+          fill="none"
+          stroke="#13324d"
+          stroke-width="2.2"
+        />
+        <path
+          d="M380 120Q330 168 362 206Q432 226 496 178L500 150Q440 112 380 120Z"
+          fill="#fff"
+          fill-opacity=".22"
+        />
+
+        <g
+          transform="translate(398 150) rotate(-14) scale(1)"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M-6 -11q-2-5-7-6M3 -12q0-5-3-8M10 -10q3-4 7-5M-6 11q-2 5-7 6M3 12q0 5-3 8M10 10q3 4 7 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path
+            d="M21 -4q6-7 11-5M21 4q6 7 11 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.8"
+          />
+          <circle cx="32" cy="-9" r="2.2" fill="#13324d" />
+          <circle cx="32" cy="9" r="2.2" fill="#13324d" />
+          <path d="M14 -8a10 10 0 0 1 0 16z" fill="#13324d" />
+          <circle cx="19" cy="-3.6" r="2.6" fill="#fff" />
+          <circle cx="19" cy="3.6" r="2.6" fill="#fff" />
+          <circle cx="19.8" cy="-3.6" r="1.2" fill="#13324d" />
+          <circle cx="19.8" cy="3.6" r="1.2" fill="#13324d" />
+          <path
+            d="M14 -9C6 -15 -10 -15 -15 -6C-18 0 -18 0 -15 6C-10 15 6 15 14 9Z"
+            fill="#d8392b"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path d="M14 0H-16" stroke="#13324d" stroke-width="1.8" />
+          <path
+            d="M-9 -9q6-3 12-2M-9 9q6 3 12 2"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+            opacity=".55"
+          />
+          <rect
+            x="-11"
+            y="-5.5"
+            width="20"
+            height="11"
+            rx="5.5"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.3"
+          />
+          <text
+            x="-1"
+            y="3.2"
+            text-anchor="middle"
+            font-family="Outfit,sans-serif"
+            font-weight="700"
+            font-size="8.6"
+            fill="#13324d"
+            stroke="none"
+          >
+            UI
+          </text>
+        </g>
+        <g
+          transform="translate(452 150) rotate(12) scale(1)"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M-6 -11q-2-5-7-6M3 -12q0-5-3-8M10 -10q3-4 7-5M-6 11q-2 5-7 6M3 12q0 5-3 8M10 10q3 4 7 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path
+            d="M21 -4q6-7 11-5M21 4q6 7 11 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.8"
+          />
+          <circle cx="32" cy="-9" r="2.2" fill="#13324d" />
+          <circle cx="32" cy="9" r="2.2" fill="#13324d" />
+          <path d="M14 -8a10 10 0 0 1 0 16z" fill="#13324d" />
+          <circle cx="19" cy="-3.6" r="2.6" fill="#fff" />
+          <circle cx="19" cy="3.6" r="2.6" fill="#fff" />
+          <circle cx="19.8" cy="-3.6" r="1.2" fill="#13324d" />
+          <circle cx="19.8" cy="3.6" r="1.2" fill="#13324d" />
+          <path
+            d="M14 -9C6 -15 -10 -15 -15 -6C-18 0 -18 0 -15 6C-10 15 6 15 14 9Z"
+            fill="#f7c65c"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path d="M14 0H-16" stroke="#13324d" stroke-width="1.8" />
+          <path
+            d="M-9 -9q6-3 12-2M-9 9q6 3 12 2"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+            opacity=".55"
+          />
+          <rect
+            x="-11"
+            y="-5.5"
+            width="20"
+            height="11"
+            rx="5.5"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.3"
+          />
+          <text
+            x="-1"
+            y="3.2"
+            text-anchor="middle"
+            font-family="Outfit,sans-serif"
+            font-weight="700"
+            font-size="8.6"
+            fill="#13324d"
+            stroke="none"
+          >
+            API
+          </text>
+        </g>
+        <g
+          transform="translate(396 186) rotate(10) scale(1)"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M-6 -11q-2-5-7-6M3 -12q0-5-3-8M10 -10q3-4 7-5M-6 11q-2 5-7 6M3 12q0 5-3 8M10 10q3 4 7 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path
+            d="M21 -4q6-7 11-5M21 4q6 7 11 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.8"
+          />
+          <circle cx="32" cy="-9" r="2.2" fill="#13324d" />
+          <circle cx="32" cy="9" r="2.2" fill="#13324d" />
+          <path d="M14 -8a10 10 0 0 1 0 16z" fill="#13324d" />
+          <circle cx="19" cy="-3.6" r="2.6" fill="#fff" />
+          <circle cx="19" cy="3.6" r="2.6" fill="#fff" />
+          <circle cx="19.8" cy="-3.6" r="1.2" fill="#13324d" />
+          <circle cx="19.8" cy="3.6" r="1.2" fill="#13324d" />
+          <path
+            d="M14 -9C6 -15 -10 -15 -15 -6C-18 0 -18 0 -15 6C-10 15 6 15 14 9Z"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path d="M14 0H-16" stroke="#13324d" stroke-width="1.8" />
+          <path
+            d="M-9 -9q6-3 12-2M-9 9q6 3 12 2"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+            opacity=".55"
+          />
+          <rect
+            x="-11"
+            y="-5.5"
+            width="20"
+            height="11"
+            rx="5.5"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.3"
+          />
+          <text
+            x="-1"
+            y="3.2"
+            text-anchor="middle"
+            font-family="Outfit,sans-serif"
+            font-weight="700"
+            font-size="8.6"
+            fill="#13324d"
+            stroke="none"
+          >
+            AI
+          </text>
+        </g>
+        <g
+          transform="translate(450 188) rotate(-10) scale(1)"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M-6 -11q-2-5-7-6M3 -12q0-5-3-8M10 -10q3-4 7-5M-6 11q-2 5-7 6M3 12q0 5-3 8M10 10q3 4 7 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path
+            d="M21 -4q6-7 11-5M21 4q6 7 11 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.8"
+          />
+          <circle cx="32" cy="-9" r="2.2" fill="#13324d" />
+          <circle cx="32" cy="9" r="2.2" fill="#13324d" />
+          <path d="M14 -8a10 10 0 0 1 0 16z" fill="#13324d" />
+          <circle cx="19" cy="-3.6" r="2.6" fill="#fff" />
+          <circle cx="19" cy="3.6" r="2.6" fill="#fff" />
+          <circle cx="19.8" cy="-3.6" r="1.2" fill="#13324d" />
+          <circle cx="19.8" cy="3.6" r="1.2" fill="#13324d" />
+          <path
+            d="M14 -9C6 -15 -10 -15 -15 -6C-18 0 -18 0 -15 6C-10 15 6 15 14 9Z"
+            fill="#236f9c"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path d="M14 0H-16" stroke="#13324d" stroke-width="1.8" />
+          <path
+            d="M-9 -9q6-3 12-2M-9 9q6 3 12 2"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+            opacity=".55"
+          />
+          <rect
+            x="-15"
+            y="-5.5"
+            width="28"
+            height="11"
+            rx="5.5"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.3"
+          />
+          <text
+            x="-1"
+            y="3.2"
+            text-anchor="middle"
+            font-family="Outfit,sans-serif"
+            font-weight="700"
+            font-size="7.4"
+            fill="#13324d"
+            stroke="none"
+          >
+            Mobile
+          </text>
+        </g>
+        <rect
+          x="320"
+          y="100"
+          width="200"
+          height="130"
+          fill="url(#mesh)"
+          clip-path="url(#netClip)"
+        />
+        <path
+          d="M380 120Q330 168 362 206Q432 226 496 178L500 150Q440 112 380 120Z"
+          fill="none"
+          stroke="#13324d"
+          stroke-width="2.4"
+        />
+        <path
+          d="M380 120Q440 112 500 150"
+          fill="none"
+          stroke="#13324d"
+          stroke-width="4"
+        />
+        <g fill="#f7c65c" stroke="#13324d" stroke-width="1.8">
+          <circle cx="392" cy="118" r="5" />
+          <circle cx="420" cy="116" r="5" />
+          <circle cx="448" cy="121" r="5" />
+          <circle cx="474" cy="132" r="5" />
+          <circle cx="496" cy="146" r="5" />
+        </g>
+        <g
+          transform="translate(1050 112) rotate(-14) scale(0.9)"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M-6 -11q-2-5-7-6M3 -12q0-5-3-8M10 -10q3-4 7-5M-6 11q-2 5-7 6M3 12q0 5-3 8M10 10q3 4 7 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path
+            d="M21 -4q6-7 11-5M21 4q6 7 11 5"
+            fill="none"
+            stroke="#13324d"
+            stroke-width="1.8"
+          />
+          <circle cx="32" cy="-9" r="2.2" fill="#13324d" />
+          <circle cx="32" cy="9" r="2.2" fill="#13324d" />
+          <path d="M14 -8a10 10 0 0 1 0 16z" fill="#13324d" />
+          <circle cx="19" cy="-3.6" r="2.6" fill="#fff" />
+          <circle cx="19" cy="3.6" r="2.6" fill="#fff" />
+          <circle cx="19.8" cy="-3.6" r="1.2" fill="#13324d" />
+          <circle cx="19.8" cy="3.6" r="1.2" fill="#13324d" />
+          <path
+            d="M14 -9C6 -15 -10 -15 -15 -6C-18 0 -18 0 -15 6C-10 15 6 15 14 9Z"
+            fill="#d8392b"
+            stroke="#13324d"
+            stroke-width="2.4"
+          />
+          <path d="M14 0H-16" stroke="#13324d" stroke-width="1.8" />
+          <path
+            d="M-9 -9q6-3 12-2M-9 9q6 3 12 2"
+            fill="none"
+            stroke="#fff"
+            stroke-width="2"
+            opacity=".55"
+          />
+          <rect
+            x="-11"
+            y="-5.5"
+            width="20"
+            height="11"
+            rx="5.5"
+            fill="#fff"
+            stroke="#13324d"
+            stroke-width="1.3"
+          />
+          <text
+            x="-1"
+            y="3.2"
+            text-anchor="middle"
+            font-family="Outfit,sans-serif"
+            font-weight="700"
+            font-size="8.6"
+            fill="#13324d"
+            stroke="none"
+          >
+            DB
+          </text>
+        </g>
+        <g transform="translate(834 86)">
+          <rect x="-144" y="-20" width="288" height="58" rx="22" fill="#fffaf0" stroke="#13324d" stroke-width="2.5" />
+          <text y="6" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="18" fill="#13324d">Catching bugs since 2025</text>
+          <text y="26" text-anchor="middle" font-family="Outfit,sans-serif" font-style="italic" font-weight="500" font-size="12.5" fill="#53606d">Every stop on the road, I go fishing for bugs.</text>
+        </g>
+      </svg>
+    </div>
+    <!-- ===== EDUCATION ===== -->
+    <section id="edu">
+      <svg
+        class="castle"
+        viewBox="0 -20 256 150"
+        overflow="visible"
+        aria-hidden="true"
+      >
+        <g stroke="#13324d" stroke-width="2.5" stroke-linejoin="round">
+          <ellipse
+            cx="110"
+            cy="122"
+            rx="104"
+            ry="7"
+            fill="#e3a63f"
+            stroke="none"
+          />
+          <path d="M20 122V70h14v-8h10v8h10v-8h10v8h14v52Z" fill="#f2b955" />
+          <path d="M118 122V70h14v-8h10v8h10v-8h10v8h14v52Z" fill="#f2b955" />
+          <path
+            d="M60 122V44h12v-9h10v9h12v-9h10v9h12v-9h10v9h12v78Z"
+            fill="#f7c868"
+          />
+          <path d="M84 122V96a14 14 0 0 1 28 0v26Z" fill="#13324d" />
+          <path d="M99 35V8" fill="none" />
+          <path d="M99 8l20 6-20 6Z" fill="#d8392b" />
+          <rect x="70" y="60" width="9" height="13" rx="4.5" fill="#13324d" />
+          <rect x="117" y="60" width="9" height="13" rx="4.5" fill="#13324d" />
+        </g>
+        <g fill="#c98a2c" opacity=".55">
+          <circle cx="34" cy="96" r="2" />
+          <circle cx="46" cy="108" r="2" />
+          <circle cx="140" cy="92" r="2" />
+          <circle cx="156" cy="110" r="2" />
+          <circle cx="74" cy="100" r="2" />
+          <circle cx="124" cy="104" r="2" />
+        </g>
+        <g stroke="#13324d" stroke-width="2.5" stroke-linejoin="round">
+          <path d="M176 122V96h60v26Z" fill="#a5642c" />
+          <path d="M174 96q0-22 32-22t32 22Z" fill="#c07a38" />
+          <path d="M174 96h64" fill="none" />
+          <path
+            d="M184 77v45M228 77v45"
+            fill="none"
+            stroke="#f7c65c"
+            stroke-width="4"
+          />
+          <rect x="200" y="90" width="12" height="14" rx="2" fill="#f7c65c" />
+          <circle cx="206" cy="96" r="2" fill="#13324d" stroke="none" />
+        </g>
+        <g fill="#f7c65c" stroke="#13324d" stroke-width="1.8">
+          <circle cx="244" cy="118" r="5" />
+          <circle cx="168" cy="119" r="4" />
+        </g>
+        <g fill="none" stroke="#fff" stroke-width="2" opacity=".85">
+          <circle cx="104" cy="2" r="4" />
+          <circle cx="112" cy="-12" r="3" />
+          <circle cx="206" cy="62" r="3.5" />
+          <circle cx="212" cy="48" r="2.5" />
+        </g></svg
+      ><svg class="eshell s1" viewBox="0 0 30 22" aria-hidden="true">
+        <path
+          d="M15 20L3 10Q15 -4 27 10Z"
+          fill="#f6a5a0"
+          stroke="#13324d"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M15 20L9 6M15 20V3M15 20L21 6"
+          fill="none"
+          stroke="#13324d"
+          stroke-width="1.6"
+        />
+        <path d="M11 20h8" stroke="#13324d" stroke-width="2.5" /></svg
+      ><svg class="eshell s2" viewBox="0 0 30 22" aria-hidden="true">
+        <path
+          d="M15 20L3 10Q15 -4 27 10Z"
+          fill="#fff3c4"
+          stroke="#13324d"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M15 20L9 6M15 20V3M15 20L21 6"
+          fill="none"
+          stroke="#13324d"
+          stroke-width="1.6"
+        />
+        <path d="M11 20h8" stroke="#13324d" stroke-width="2.5" /></svg
+      ><svg class="eshell s3" viewBox="0 0 30 30" aria-hidden="true">
+        <path
+          d="M15 2l3.6 8.4 9 .8-6.8 6 2 8.8L15 21.4 7.2 26l2-8.8-6.8-6 9-.8Z"
+          fill="#ef8a2b"
+          stroke="#13324d"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        />
+        <g fill="#fff3c4">
+          <circle cx="15" cy="12" r="1.3" />
+          <circle cx="11" cy="16" r="1.1" />
+          <circle cx="19" cy="16" r="1.1" />
+        </g></svg
+      ><svg class="eshell s4" viewBox="0 0 30 22" aria-hidden="true">
+        <path
+          d="M15 20L3 10Q15 -4 27 10Z"
+          fill="#fffaf0"
+          stroke="#13324d"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        />
+        <path
+          d="M15 20L9 6M15 20V3M15 20L21 6"
+          fill="none"
+          stroke="#13324d"
+          stroke-width="1.6"
+        />
+        <path d="M11 20h8" stroke="#13324d" stroke-width="2.5" /></svg
+      ><svg class="eshell s5" viewBox="0 0 30 30" aria-hidden="true">
+        <path
+          d="M15 2l3.6 8.4 9 .8-6.8 6 2 8.8L15 21.4 7.2 26l2-8.8-6.8-6 9-.8Z"
+          fill="#ef8a2b"
+          stroke="#13324d"
+          stroke-width="2.5"
+          stroke-linejoin="round"
+        />
+        <g fill="#fff3c4">
+          <circle cx="15" cy="12" r="1.3" />
+          <circle cx="11" cy="16" r="1.1" />
+          <circle cx="19" cy="16" r="1.1" />
+        </g>
+      </svg>
+      <svg
+        class="wave"
+        viewBox="0 0 1200 40"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 41V20Q50 0 100 20T200 20T300 20T400 20T500 20T600 20T700 20T800 20T900 20T1000 20T1100 20T1200 20V41Z"
+          fill="#f7c65c"
+        />
+      </svg>
+      <div class="wrap edu">
+        <div>
+          <h2>Education</h2>
+          <div class="ecard">
+            <span class="eicon">
+              <svg
+                viewBox="0 0 24 24"
+                width="26"
+                height="26"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M2 9l10-5 10 5-10 5z" />
+                <path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6" />
+              </svg>
+            </span>
+            <div>
+              <h3>Bachelor of Information Technology</h3>
+              <p>
+                Ho Chi Minh City University of Foreign Languages and Information
+                Technology (HUFLIT)
+              </p>
+              <span class="score">2021 – 2025</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2>Certifications</h2>
+          <div class="ecard">
+            <span class="eicon" style="background: var(--red)">
+              <svg
+                viewBox="0 0 24 24"
+                width="26"
+                height="26"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="9" r="6" />
+                <path d="M9 14l-2 7 5-3 5 3-2-7" />
+              </svg>
+            </span>
+            <div>
+              <h3>TOEIC 640</h3>
+              <p>Reading &amp; Listening</p>
+            </div>
+          </div>
+          <div class="ecard">
+            <span class="eicon" style="background: #2f9c9a">
+              <svg
+                viewBox="0 0 24 24"
+                width="26"
+                height="26"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="9" r="6" />
+                <path d="M9 14l-2 7 5-3 5 3-2-7" />
+              </svg>
+            </span>
+            <div>
+              <h3>Google Agile Essentials</h3>
+              <p>Agile and Scrum basics</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <svg
+        class="wave"
+        viewBox="0 0 1200 40"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 40V20Q50 0 100 20T200 20T300 20T400 20T500 20T600 20T700 20T800 20T900 20T1000 20T1100 20T1200 20V40Z"
+          fill="#13324d"
+        />
+      </svg>
+      <div class="wrap">
+        <div class="chead">
+          <img
+            src="images/me.jpg"
+            alt="Photo of Tran Viet Quang"
+            width="96"
+            height="96"
+          />
+          <div>
+            <h2>Contact</h2>
+            <p>
+              I am open to QA/QC or Tester roles in Ho Chi Minh City. Feel free
+              to reach out.
+            </p>
+            <span class="open"><i></i>Open to work</span>
+          </div>
+        </div>
+
+        <div class="ct">
+          <a class="cc" href="mailto:quangvutran61@gmail.com">
+            <span class="ci"
+              ><svg
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" /></svg
+            ></span>
+            <span><small>Email</small><b>quangvutran61@gmail.com</b></span>
+          </a>
+          <a class="cc" href="https://www.linkedin.com/in/tr%E1%BA%A7n-vi%E1%BB%87t-quang-b608b72a5/" target="_blank" rel="noopener">
+            <span class="ci"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></svg></span>
+            <span><small>LinkedIn</small><b>Trần Việt Quang</b></span>
+          </a>
+        </div>
+
+        <div class="cact">
+          <button type="button" class="p" id="copyEmail">
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="M3 7l9 6 9-6" />
+            </svg>
+            <span>Copy email</span>
+          </button>
+          <a
+            class="s"
+            href="TranVietQuang_QC.pdf"
+            download="TranVietQuang_QC.pdf"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />
+            </svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Tran Viet Quang</span>
+        <span>Built with HTML, CSS, JavaScript and SVG</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
