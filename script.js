@@ -465,6 +465,7 @@ const stops = [
       "Long-term: keep growing into automation and senior QA. The road goes on.",
     ],
     link: "https://github.com/quangtran789/orangehrm-playwright-automation",
+    goals: true, // hiện link sang trang mục tiêu (goals.html)
   },
 ];
 
@@ -509,7 +510,8 @@ function show(i) {
     <h3>${s.title}</h3>
     <div class="d">${s.date}${s.now ? " · <b>Open to work</b>" : ""}</div>
         <ul>${s.points.map((x) => `<li>${x}</li>`).join("")}</ul>
-    ${s.link ? `<p class="plink"><a href="${s.link}">See my Playwright project on GitHub →</a></p>` : ""}`;
+    ${s.link ? `<p class="plink"><a href="${s.link}">See my Playwright project on GitHub →</a></p>` : ""}
+    ${s.goals ? `<p class="plink"><a href="goals.html">See my goals: the climb ahead →</a></p>` : ""}`;
   pop.style.display = "block";
   place();
   document.getElementById("close").onclick = () => (pop.style.display = "none");

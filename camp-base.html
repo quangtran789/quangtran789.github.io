@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base camp · Now – Tran Viet Quang</title>
+<meta name="description" content="Base camp: Land my next QA/QC role in Ho Chi Minh City.">
+<link rel="icon" href="images/me.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#13324d;--cream:#fcefd2;--paper:#fffaf0;--red:#d8392b;--yellow:#f7c65c;--teal:#2f9c9a;--green:#3cc36b}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 Outfit,sans-serif;color:var(--navy);background:#0b2236}
+a{color:inherit}
+.px{font-family:"Press Start 2P",ui-monospace,monospace;letter-spacing:.02em}
+.top{max-width:1100px;margin:0 auto;padding:16px 20px 12px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;background:var(--paper);color:var(--navy);border:3px solid var(--navy);font-weight:700;text-decoration:none;box-shadow:0 5px 0 rgba(0,0,0,.3)}
+.back:hover{background:var(--yellow)}
+.stage-tag{color:#f7d978;font-size:11px}
+.game{max-width:1100px;margin:0 auto;padding:0 20px 20px}
+.arena{position:relative;aspect-ratio:16/8.4;border:4px solid #0a1a2b;border-radius:18px 18px 0 0;overflow:hidden;background:#3d8fb0 url(images/px-mountain.png) 74% 38%/170% auto no-repeat;image-rendering:pixelated}
+.arena::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,0) 40%,rgba(252,239,210,.55) 100%)}
+.plat{position:absolute;height:auto;image-rendering:pixelated;filter:drop-shadow(0 8px 0 rgba(10,26,43,.18))}
+.plat.boss{right:8%;top:43%;width:32%}
+.plat.me{left:5%;bottom:-5%;width:36%}
+.boss-spr{position:absolute;right:9.5%;top:13%;width:29%;cursor:pointer;border:0;background:none;padding:0;animation:idle 3.2s ease-in-out infinite}
+.boss-spr img{width:100%;height:auto;display:block;image-rendering:pixelated;filter:drop-shadow(0 12px 10px rgba(10,26,43,.35))}
+.boss-spr:focus-visible{outline:3px dashed var(--yellow);outline-offset:6px}
+.boss-spr.hit img{animation:greet 1s ease-in-out}
+@keyframes idle{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes greet{0%,100%{transform:translateY(0) scale(1);filter:drop-shadow(0 12px 10px rgba(10,26,43,.35))}35%{transform:translateY(-14px) scale(1.04);filter:drop-shadow(0 0 22px rgba(255,236,160,.95))}65%{transform:translateY(-4px) scale(1.01)}}
+.me-spr{image-rendering:pixelated;position:absolute;left:15.5%;bottom:10%;height:46%;width:auto;filter:drop-shadow(0 10px 8px rgba(10,26,43,.3));animation:breathe 3s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.02)}}
+.box{position:absolute;background:var(--paper);border:4px solid var(--navy);border-radius:14px 4px 14px 4px;box-shadow:0 6px 0 rgba(10,26,43,.35);padding:12px 16px 12px}
+.box h2{margin:0;font-size:14px;line-height:1.3;display:flex;justify-content:space-between;gap:10px}
+.box h2 small{font-size:11px;color:var(--red)}
+.box .sub{margin:4px 0 8px;font-size:13px;color:#53606d}
+.box.foe{left:4%;top:7%;width:min(40%,380px)}
+.box.mine{right:4%;bottom:8%;width:min(42%,400px)}
+.bar{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:700;margin-top:6px}
+.bar b{flex:none;min-width:30px;font-family:"Press Start 2P",monospace;font-size:9px;color:#f7c65c;background:var(--navy);padding:3px 4px;border-radius:4px;text-align:center}
+.bar .tr{flex:1;height:12px;border:3px solid var(--navy);border-radius:999px;background:#dfe6e3;overflow:hidden}
+.bar .tr i{display:block;height:100%;width:var(--v);background:var(--c,var(--green));border-radius:999px;transition:width 1s}
+.bar.bless .tr i{--c:linear-gradient(90deg,#f7c65c,#f29a3a)}
+.bar.exp .tr{height:8px;border-width:2px}
+.bar.exp .tr i{--c:#3aa0e8}
+.num{text-align:right;font-size:11px;margin-top:3px;color:#53606d}
+.stars{display:flex;gap:6px;margin-top:8px}
+.st{display:inline-block;width:26px;height:26px}
+.st svg{width:100%;height:100%;display:block}
+.st.on svg path{fill:var(--yellow);stroke:var(--navy);stroke-width:1.6;stroke-linejoin:round}
+.st.off svg path{fill:#e6e1d4;stroke:#9aa5ae;stroke-width:1.6;stroke-dasharray:3 2;stroke-linejoin:round}
+.st.on{animation:shine 2.4s ease-in-out infinite}
+.st.on:nth-child(2){animation-delay:.3s}.st.on:nth-child(3){animation-delay:.6s}.st.on:nth-child(4){animation-delay:.9s}
+@keyframes shine{0%,100%{filter:drop-shadow(0 0 0 rgba(247,198,92,0))}50%{filter:drop-shadow(0 0 6px rgba(247,198,92,.95))}}
+.dock{display:grid;grid-template-columns:1fr 300px;border:4px solid #0a1a2b;border-top:0;border-radius:0 0 18px 18px;overflow:hidden;background:var(--navy)}
+.say{position:relative;margin:12px;background:var(--paper);border:4px solid #e3a63f;border-radius:10px;padding:16px 20px;min-height:104px;font-size:12px;line-height:2;color:var(--navy)}
+.say::after{content:"▼";position:absolute;right:14px;bottom:8px;font-size:10px;color:var(--red);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.menu{margin:12px 12px 12px 0;background:var(--paper);border:4px solid var(--navy);border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:8px}
+.menu button{font:10px/1.2 "Press Start 2P",monospace;color:var(--navy);background:none;border:0;border-radius:8px;padding:12px 8px 12px 22px;text-align:left;cursor:pointer;position:relative}
+.menu button::before{content:"";position:absolute;left:6px;top:50%;border:6px solid transparent;border-left:8px solid var(--red);transform:translateY(-50%);opacity:0}
+.menu button:hover,.menu button[aria-selected="true"]{background:#fbe3a7}
+.menu button:hover::before,.menu button[aria-selected="true"]::before{opacity:1}
+.menu button:focus-visible{outline:3px solid var(--red)}
+.panel{max-width:1100px;margin:0 auto;padding:22px 20px 10px}
+.pane{background:var(--paper);border:4px solid var(--navy);border-radius:16px;padding:22px 24px;box-shadow:0 6px 0 rgba(0,0,0,.3)}
+.js .pane[hidden]{display:none}
+.pane h3{margin:0 0 4px;font-size:15px}
+.pane .hint{margin:0 0 14px;color:#53606d;font-size:15px}
+.bigstars{display:flex;gap:10px;margin:6px 0 16px}
+.bigstars .st{width:52px;height:52px}
+.mlist,.blist,.plist{list-style:none;margin:0;padding:0}
+.mlist li{display:flex;gap:14px;align-items:center;padding:10px 0;border-top:2px dashed #e6d7b4}
+.mlist li:first-child{border-top:0}
+.mlist .st{width:30px;height:30px;flex:none}
+.mlist span{flex:1}
+.mlist em{font:normal 9px/1 "Press Start 2P",monospace;padding:6px 8px;border-radius:6px;background:#dff3e5;color:#1d6b3a;flex:none}
+.mlist li.off em{background:#fde2d0;color:#a6461a}
+.mlist li.off span{font-weight:700}
+.blist li{display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-top:2px dashed #e6d7b4}
+.blist li:first-child{border-top:0}
+.blist .it{flex:none;width:34px;height:34px;border:3px solid var(--navy);border-radius:8px;background:var(--yellow);display:grid;place-items:center;font:11px "Press Start 2P",monospace}
+.blist div{flex:1}.blist b{display:block}.blist div span{color:#53606d;font-size:15px}
+.blist em{font:normal 10px "Press Start 2P",monospace;color:#53606d;padding-top:8px}
+.plist li{padding:7px 0}
+.plist a{font-weight:700;color:var(--red);text-decoration:none}.plist a:hover{text-decoration:underline}
+.navrow{max-width:1100px;margin:0 auto;padding:22px 20px 50px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.nav{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:999px;border:3px solid var(--navy);background:var(--paper);color:var(--navy);font-weight:700;text-decoration:none;box-shadow:0 5px 0 rgba(0,0,0,.3)}
+.nav:hover{background:var(--yellow)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:380px){.boss-spr{top:30%!important}}
+@media (max-width:860px){
+ .arena{aspect-ratio:1/1.08;background-size:auto 120%;background-position:64% 30%}
+ .box{padding:8px 10px}
+ .box h2{font-size:10px}.box h2 small{font-size:9px}
+ .box .sub{display:none}
+ .box.foe{width:60%;top:3%;left:3%}
+ .box.mine{width:54%;right:3%;bottom:4%}
+ .boss-spr{width:46%;top:27%;right:2%}
+ .plat.boss{width:50%;right:0;top:50%}
+ .me-spr{left:8%;height:40%;bottom:9%}
+ .plat.me{left:-2%;bottom:-2%;width:52%}
+ .st{width:18px;height:18px}
+ .stars{gap:3px;margin-top:5px}
+ .bar{margin-top:4px}
+ .num{font-size:10px}
+ .dock{grid-template-columns:1fr}
+ .menu{margin:0 12px 12px}
+ .say{min-height:92px;font-size:10px}
+ .bigstars .st{width:40px;height:40px}
+ .pane{padding:18px}
+}
+@media (prefers-reduced-motion:reduce){.boss-spr,.me-spr,.st.on,.say::after,.boss-spr.hit img{animation:none}.bar .tr i{transition:none}}
+</style>
+</head>
+<body>
+<div class="top"><a class="back" href="goals.html">← Back to the mountain</a><span class="stage-tag px">AREA 1 · BASE CAMP</span></div>
+<div class="game">
+ <div class="arena" role="img" aria-label="Base camp scene: Quang, a hiker with an orange backpack, meets the Black Tortoise, the guardian of this area, on its floating rock">
+  <img class="plat boss" src="images/px-plat-boss.png" alt=""><img class="plat me" src="images/px-plat-me.png" alt="">
+  <button class="boss-spr" type="button" id="boss" aria-label="Say hello to the Black Tortoise"><img src="images/px-xuanwu.png" alt=""></button>
+  <img class="me-spr" src="images/px-hiker.png" alt="">
+  <div class="box foe" aria-hidden="false">
+   <h2 class="px">BLACK TORTOISE <small>GUARDIAN</small></h2>
+   <p class="sub">Watches over Base camp · steady and patient</p>
+   <div class="bar bless"><b>BLESS</b><span class="tr"><i style="--v:80%"></i></span></div>
+   <div class="num">Blessing 4 / 5 · 1 mission left</div>
+  </div>
+  <div class="box mine">
+   <h2 class="px">QUANG <small>QA/QC</small></h2>
+   <div class="bar exp"><b>EXP</b><span class="tr"><i style="--v:80%"></i></span></div>
+   <div class="stars" aria-label="4 of 5 mission stars"><i class="st on" title="Finish my QA/QC trainee program at Mebisoft (Dec 2026)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st on" title="Build a Playwright project: 66 tests for OrangeHRM, 3 real bugs reported"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st on" title="Make this portfolio website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st on" title="Update my CV and LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st off" title="Get my next QA/QC role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i></div>
+  </div>
+ </div>
+ <div class="dock">
+  <p class="say px" id="say" aria-live="polite">Quang reached Base camp, the home of the BLACK TORTOISE. It watches over this place. Finish 5 missions to earn its blessing. Goal: Land my next QA/QC role in Ho Chi Minh City.</p>
+  <div class="menu" role="tablist" aria-label="Base camp menu">
+   <button class="px" role="tab" id="t-missions" aria-controls="p-missions" aria-selected="true" data-k="missions">MISSIONS</button>
+   <button class="px" role="tab" id="t-bag" aria-controls="p-bag" aria-selected="false" data-k="bag">BAG</button>
+   <button class="px" role="tab" id="t-proof" aria-controls="p-proof" aria-selected="false" data-k="proof">PROOF</button>
+   <button class="px" role="tab" id="t-run" aria-selected="false" data-k="run">LEAVE</button>
+  </div>
+ </div>
+</div>
+<div class="panel">
+ <section class="pane" id="p-missions" role="tabpanel" aria-labelledby="t-missions">
+  <h3 class="px">MISSIONS · 4/5 STARS</h3>
+  <p class="hint">Each mission I finish lights up one star. With five stars, the Black Tortoise gives its blessing and the trail to Camp 1 opens.</p>
+  <div class="bigstars" aria-hidden="true"><i class="st on" title="Finish my QA/QC trainee program at Mebisoft (Dec 2026)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st on" title="Build a Playwright project: 66 tests for OrangeHRM, 3 real bugs reported"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st on" title="Make this portfolio website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st on" title="Update my CV and LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><i class="st off" title="Get my next QA/QC role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i></div>
+  <ul class="mlist"><li class="on"><i class="st on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><span>Finish my QA/QC trainee program at Mebisoft (Dec 2026)</span><em>Cleared</em></li><li class="on"><i class="st on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><span>Build a Playwright project: 66 tests for OrangeHRM, 3 real bugs reported</span><em>Cleared</em></li><li class="on"><i class="st on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><span>Make this portfolio website</span><em>Cleared</em></li><li class="on"><i class="st on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><span>Update my CV and LinkedIn</span><em>Cleared</em></li><li class="off"><i class="st off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 1-5.1 4.9 1.2 7-6.2-3.3-6.2 3.3 1.2-7L1.9 9.2l7-1z"/></svg></i><span>Get my next QA/QC role</span><em>In progress</em></li></ul>
+ </section>
+ <section class="pane" id="p-bag" role="tabpanel" aria-labelledby="t-bag" hidden>
+  <h3 class="px">BAG · WHAT I CARRY</h3>
+  <p class="hint">Every climb starts at base camp. This is what I am carrying with me before the next part of the trail.</p>
+  <ul class="blist"><li><span class="it">1</span><div><b>About 1 year of QC experience</b><span>Three companies: Bewell Pharma (2025), Rainscales Vietnam (2026) and Mebisoft (2026).</span></div><em>×1</em></li><li><span class="it">2</span><div><b>Manual, UAT and API testing</b><span>Test cases for 22 business flows of a contract system, API tests with Postman, Swagger and Scalar.</span></div><em>×1</em></li><li><span class="it">3</span><div><b>AI testing</b><span>Computer vision testing with Ground Truth, false positives and missed detections.</span></div><em>×1</em></li><li><span class="it">4</span><div><b>Basic automation</b><span>Playwright + TypeScript and Selenium WebDriver (Node.js) in personal projects.</span></div><em>×1</em></li></ul>
+ </section>
+ <section class="pane" id="p-proof" role="tabpanel" aria-labelledby="t-proof" hidden>
+  <h3 class="px">PROOF</h3>
+  <p class="hint">Real work you can open and check.</p>
+  <ul class="plist"><li><a href="https://github.com/quangtran789/orangehrm-playwright-automation" target="_blank" rel="noopener">▸ OrangeHRM Playwright project</a></li><li><a href="index.html#samples">▸ Test report, bug reports and test cases</a></li><li><a href="https://github.com/quangtran789/selenium-nodejs-test" target="_blank" rel="noopener">▸ Selenium project (Node.js)</a></li><li><a href="TranVietQuang_QC.pdf">▸ My CV (PDF)</a></li></ul>
+ </section>
+</div>
+<div class="navrow"><a class="nav" href="goals.html">← Back to the mountain</a><a class="nav" href="goals.html#g-c1">Camp 1 · 2027 →</a></div>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+ const L={"intro": "Quang reached Base camp, the home of the BLACK TORTOISE. It watches over this place. Finish 5 missions to earn its blessing. Goal: Land my next QA/QC role in Ho Chi Minh City.", "missions": "Quang has 4 of 5 stars. One mission is left: Get my next QA/QC role.", "bag": "Quang checked the bag. This is what he carries for the climb.", "proof": "Quang showed his proof. Real projects and documents you can open.", "run": "Quang waves goodbye to the BLACK TORTOISE and heads back to the mountain...", "hit": "The BLACK TORTOISE nods slowly: Steady steps build a strong base."};
+ const say=document.getElementById('say');
+ const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let tm=null;
+ function type(t){
+  clearInterval(tm);
+  if(calm){say.textContent=t;return}
+  let i=0;say.textContent='';
+  tm=setInterval(()=>{say.textContent=t.slice(0,++i);if(i>=t.length)clearInterval(tm)},22);
+ }
+ type(L.intro);
+ const tabs=[...document.querySelectorAll('.menu button')];
+ function pick(k,focus){
+  if(k==='run'){type(L.run);setTimeout(()=>location.href='goals.html',1300);return}
+  tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+  document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+k);
+  type(L[k]);
+  if(focus)document.getElementById('p-'+k).scrollIntoView({behavior:calm?'auto':'smooth',block:'nearest'});
+ }
+ tabs.forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k,true)));
+ const boss=document.getElementById('boss');
+ boss.addEventListener('click',()=>{
+  boss.classList.remove('hit');void boss.offsetWidth;boss.classList.add('hit');
+  type(L.hit);
+ });
+})();
+</script>
+</body>
+</html>

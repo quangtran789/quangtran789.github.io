@@ -1250,3 +1250,59 @@ footer .wrap {
   top: -46px;
   transform: rotate(-10deg);
 }
+
+/* Con cua đi qua đi lại trên đỉnh cát */
+#edu .crab{animation:crabwalk 9s ease-in-out infinite}
+@keyframes crabwalk{0%{transform:translate(0.0px,0.0px) rotate(0deg)}
+8%{transform:translate(0.0px,0.0px) rotate(0deg)}
+20%{transform:translate(13.0px,0.7px) rotate(4deg)}
+30%{transform:translate(26.0px,2.8px) rotate(0deg)}
+42%{transform:translate(26.0px,2.8px) rotate(0deg)}
+54%{transform:translate(13.0px,0.7px) rotate(4deg)}
+65%{transform:translate(0.0px,0.0px) rotate(0deg)}
+72%{transform:translate(-13.0px,0.7px) rotate(-4deg)}
+82%{transform:translate(-26.0px,2.8px) rotate(0deg)}
+92%{transform:translate(-26.0px,2.8px) rotate(0deg)}
+100%{transform:translate(0.0px,0.0px) rotate(0deg)}
+}
+@media(max-width:640px){#edu .crab{animation-name:crabwalk-s}
+}
+@keyframes crabwalk-s{0%{transform:translate(0.0px,0.0px) rotate(0deg)}
+8%{transform:translate(0.0px,0.0px) rotate(0deg)}
+20%{transform:translate(4.0px,0.7px) rotate(4deg)}
+30%{transform:translate(8.0px,2.8px) rotate(0deg)}
+42%{transform:translate(8.0px,2.8px) rotate(0deg)}
+54%{transform:translate(4.0px,0.7px) rotate(4deg)}
+65%{transform:translate(0.0px,0.0px) rotate(0deg)}
+72%{transform:translate(-4.0px,0.7px) rotate(-4deg)}
+82%{transform:translate(-8.0px,2.8px) rotate(0deg)}
+92%{transform:translate(-8.0px,2.8px) rotate(0deg)}
+100%{transform:translate(0.0px,0.0px) rotate(0deg)}
+}
+@media(prefers-reduced-motion:reduce){#edu .crab{animation:none}
+}
+
+
+
+/* Mỏ neo nhỏ nằm trên cát (thay lâu đài cát) */
+#edu .anchor {
+  position: absolute;
+  left: max(60px, calc(50% - 470px));
+  bottom: 30px;
+  width: 78px;
+  pointer-events: none;
+}
+@media (max-width: 860px) {
+  #edu {
+    padding-bottom: 120px;
+  }
+  #edu .anchor {
+    left: 10%;
+    width: 64px;
+  }
+}
+
+
+/* "Next stop" trên đầu trang: link sang trang mục tiêu */
+.pl.goalsLink { text-decoration: none; color: inherit; }
+.pl.goalsLink:hover { background: var(--yellow); }
