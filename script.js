@@ -66,6 +66,7 @@ const projects = [
     main: true,
     where: "Mebisoft · 2026",
     title: "Document & Contract Management System",
+    stats: [["22","business flows"],["30+","metadata fields"]],
     desc: "Enterprise system that digitizes the contract lifecycle for a legal team, integrated with MISA eSign and SharePoint.",
     points: [
       "Wrote UAT business test cases for 22 core flows: drafting from templates, review, approval, e-signing or paper signing, and archiving.",
@@ -109,6 +110,7 @@ const projects = [
     main: true,
     where: "Rainscales Vietnam · 2026",
     title: "AI Video Analytics System",
+    stats: [["3","test sites"]],
     desc: "Computer vision system that detects objects and events from camera footage.",
     points: [
       "Tested computer vision features in warehouses, kindergartens and oil depots.",
@@ -124,6 +126,7 @@ const projects = [
     cat: "work",
     where: "Bewell Pharma JSC · 2025",
     title: "Pharmacy E-commerce Platform",
+    stats: [["3","apps tested"],["2","delivery partners"]],
     desc: "Customer web, mobile app and admin portal for an online pharmacy.",
     points: [
       "Tested the full purchase journey: account, browsing, ordering, payment and order processing.",
@@ -141,6 +144,7 @@ const projects = [
     wip: true, // dự án đang làm: hiện nhãn "In progress" + link xuống Sample work
     where: "Personal project · 2026",
     title: "OrangeHRM Test Automation – Playwright",
+    stats: [["66","tests"],["3","real bugs"]],
     desc: "UI and API test automation for OrangeHRM, an open-source HR system, running in Docker.",
     points: [
       "Wrote 66 automated tests for Login, Logout, Dashboard and PIM, including 32 for Add Employee.",
@@ -161,6 +165,7 @@ const projects = [
     cat: "auto",
     where: "Personal project · 2025",
     title: "Automation Testing Framework – E-commerce",
+    stats: [["20","UI tests"]],
     desc: "UI automation for an e-commerce website (a bakery shop).",
     points: [
       "Wrote 20 Selenium WebDriver (Node.js) tests for login, register, logout, product listing and add to cart.",
@@ -175,6 +180,7 @@ const projects = [
     cat: "study",
     where: "Internship project · Quoc Bao Software · 2024",
     title: "Supermarket Mobile App – Full-stack Developer & Tester",
+    stats: [["8","languages"]],
     desc: "Built and tested on my own, with guidance from my supervisor.",
     points: [
       "Designed the UI in Figma, then built the Flutter app and a Node.js / Express / MongoDB API with JWT login.",
@@ -249,6 +255,11 @@ pjEl.innerHTML = projects
       </span>
     </div>
     <h3>${p.title}</h3>
+    ${
+      p.stats
+        ? `<div class="pstats">${p.stats.map((s) => `<span><b>${s[0]}</b>${s[1]}</span>`).join("")}</div>`
+        : ""
+    }
     <p class="desc">${p.desc}</p>
     <ul>${top.map((x) => `<li>${x}</li>`).join("")}</ul>
     ${
@@ -268,7 +279,26 @@ pjEl.innerHTML = projects
     <div class="chips">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div>
   </article>`;
   })
-  .join("");
+  .join("") + nextCard();
+
+// Thẻ "Next on my list": những việc tôi định làm tiếp (đổi nội dung ở đây)
+function nextCard() {
+  const next = [
+    ["Employee List tests", "Add search and filter tests to my OrangeHRM suite"],
+    ["Run on Firefox", "Run the same Playwright suite on a second browser"],
+    ["Test this portfolio", "Playwright tests for this site, run by GitHub Actions"],
+  ];
+  return `
+  <article class="pj nextpj" data-cat="next">
+    <div class="np-in">
+      <svg class="np-ic" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="25" fill="#fffaf0" stroke="#13324d" stroke-width="3"/><circle cx="30" cy="30" r="19" fill="none" stroke="#9fcfd0" stroke-width="2" stroke-dasharray="2 4"/><path class="needle" d="M30 10 L35 30 L30 50 L25 30 Z" fill="#13324d"/><path class="needle" d="M30 10 L35 30 L25 30 Z" fill="#d8392b"/><circle cx="30" cy="30" r="3" fill="#f7c65c" stroke="#13324d" stroke-width="1.5"/></svg>
+      <span class="np-k">Next on my list</span>
+      <h3>Coming soon</h3>
+      <ul class="np-list">${next.map((n) => `<li><b>${n[0]}</b><span>${n[1]}</span></li>`).join("")}</ul>
+      <a class="np-link" href="https://github.com/quangtran789">Follow along on GitHub →</a>
+    </div>
+  </article>`;
+}
 
 // ===== DỰ ÁN: bấm nút lọc =====
 pf.addEventListener("click", (e) => {
@@ -674,7 +704,7 @@ const seaSvg = document.querySelector(".sea svg");
 function fitSea() {
   seaSvg.setAttribute(
     "viewBox",
-    innerWidth <= 640 ? "394 0 592 220" : "0 0 1200 220",
+    innerWidth <= 640 ? "335 0 405 220" : "0 0 1200 220",
   );
 }
 fitSea();
@@ -707,3 +737,4 @@ document.querySelectorAll(".stabs button").forEach((b) =>
     });
   }),
 );
+
