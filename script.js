@@ -32,8 +32,8 @@ const jobs = [
 // Vẽ sau khi đã có danh sách dự án (để đếm số dự án của từng công ty)
 function renderJobs() {
   document.getElementById("jobs").innerHTML = jobs
-  .map(
-    (j) => `
+    .map(
+      (j) => `
   <li class="job">
     <span class="num" aria-hidden="true">${j[0]}</span>
     <div class="when">${j[1]}</div>
@@ -46,8 +46,8 @@ function renderJobs() {
     </div>
   </li>
 `,
-  )
-  .join("");
+    )
+    .join("");
 }
 
 // Link "See N projects ↓": đếm dự án có "where" bắt đầu bằng tên công ty
@@ -66,7 +66,10 @@ const projects = [
     main: true,
     where: "Mebisoft · 2026",
     title: "Document & Contract Management System",
-    stats: [["22","business flows"],["30+","metadata fields"]],
+    stats: [
+      ["22", "business flows"],
+      ["30+", "metadata fields"],
+    ],
     desc: "Enterprise system that digitizes the contract lifecycle for a legal team, integrated with MISA eSign and SharePoint.",
     points: [
       "Wrote UAT business test cases for 22 core flows: drafting from templates, review, approval, e-signing or paper signing, and archiving.",
@@ -110,7 +113,7 @@ const projects = [
     main: true,
     where: "Rainscales Vietnam · 2026",
     title: "AI Video Analytics System",
-    stats: [["3","test sites"]],
+    stats: [["3", "test sites"]],
     desc: "Computer vision system that detects objects and events from camera footage.",
     points: [
       "Tested computer vision features in warehouses, kindergartens and oil depots.",
@@ -126,7 +129,10 @@ const projects = [
     cat: "work",
     where: "Bewell Pharma JSC · 2025",
     title: "Pharmacy E-commerce Platform",
-    stats: [["3","apps tested"],["2","delivery partners"]],
+    stats: [
+      ["3", "apps tested"],
+      ["2", "delivery partners"],
+    ],
     desc: "Customer web, mobile app and admin portal for an online pharmacy.",
     points: [
       "Tested the full purchase journey: account, browsing, ordering, payment and order processing.",
@@ -144,19 +150,27 @@ const projects = [
     wip: true, // dự án đang làm: hiện nhãn "In progress" + link xuống Sample work
     where: "Personal project · 2026",
     title: "OrangeHRM Test Automation – Playwright",
-    stats: [["66","tests"],["3","real bugs"]],
+    stats: [
+      ["66", "tests"],
+      ["3", "real bugs"],
+    ],
     desc: "UI and API test automation for OrangeHRM, an open-source HR system, running in Docker.",
     points: [
       "Wrote 66 automated tests for Login, Logout, Dashboard and PIM, including 32 for Add Employee.",
       "Found 3 real bugs, reported them in GitHub Issues and marked them with test.fail() so the suite stays green until they are fixed.",
       "Used Page Object Model, custom fixtures and data-driven tests.",
       "Logged in once with storageState; used the API to create and clean up test data.",
+      "Tests run on GitHub Actions on every push, and the HTML report is published to GitHub Pages.",
     ],
-    tags: ["Playwright", "TypeScript", "API", "Docker"],
+    tags: ["Playwright", "TypeScript", "API", "Docker", "GitHub Actions"],
     links: [
       [
         "Repo",
         "https://github.com/quangtran789/orangehrm-playwright-automation",
+      ],
+      [
+        "Live test report",
+        "https://quangtran789.github.io/orangehrm-playwright-automation/",
       ],
     ],
   },
@@ -165,7 +179,7 @@ const projects = [
     cat: "auto",
     where: "Personal project · 2025",
     title: "Automation Testing Framework – E-commerce",
-    stats: [["20","UI tests"]],
+    stats: [["20", "UI tests"]],
     desc: "UI automation for an e-commerce website (a bakery shop).",
     points: [
       "Wrote 20 Selenium WebDriver (Node.js) tests for login, register, logout, product listing and add to cart.",
@@ -180,7 +194,7 @@ const projects = [
     cat: "study",
     where: "Internship project · Quoc Bao Software · 2024",
     title: "Supermarket Mobile App – Full-stack Developer & Tester",
-    stats: [["8","languages"]],
+    stats: [["8", "languages"]],
     desc: "Built and tested on my own, with guidance from my supervisor.",
     points: [
       "Designed the UI in Figma, then built the Flutter app and a Node.js / Express / MongoDB API with JWT login.",
@@ -241,11 +255,12 @@ pf.innerHTML = filters
   .join("");
 
 // ===== DỰ ÁN: thẻ =====
-pjEl.innerHTML = projects
-  .map((p) => {
-    const top = p.points.slice(0, 3); // 3 ý đầu: luôn hiện
-    const more = p.points.slice(3); // phần còn lại: ẩn trong "+ more"
-    return `
+pjEl.innerHTML =
+  projects
+    .map((p) => {
+      const top = p.points.slice(0, 3); // 3 ý đầu: luôn hiện
+      const more = p.points.slice(3); // phần còn lại: ẩn trong "+ more"
+      return `
   <article class="pj ${p.main ? "main" : ""}" data-cat="${p.cat}">
     <div class="top">
       <span class="where">${p.where}</span>
@@ -278,15 +293,21 @@ pjEl.innerHTML = projects
     }
     <div class="chips">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div>
   </article>`;
-  })
-  .join("") + nextCard();
+    })
+    .join("") + nextCard();
 
 // Thẻ "Next on my list": những việc tôi định làm tiếp (đổi nội dung ở đây)
 function nextCard() {
   const next = [
-    ["Employee List tests", "Add search and filter tests to my OrangeHRM suite"],
+    [
+      "Employee List tests",
+      "Add search and filter tests to my OrangeHRM suite",
+    ],
     ["Run on Firefox", "Run the same Playwright suite on a second browser"],
-    ["Test this portfolio", "Playwright tests for this site, run by GitHub Actions"],
+    [
+      "Test this portfolio",
+      "Playwright tests for this site, run by GitHub Actions",
+    ],
   ];
   return `
   <article class="pj nextpj" data-cat="next">
@@ -633,7 +654,8 @@ const beam = () => `
   <path d="M1124 509 L900 548 L930 604 Z" fill="url(#beamG)"/>`;
 
 // Bến Bug Harbor: cầu gỗ, lan can, cột đèn, biển tên (bến trống vì thuyền Q đã ra khơi)
-const harbor = () => `<g stroke-linejoin="round" stroke-linecap="round"><rect x="797" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M790 635q3-2.5 6 0M804 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="833" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M826 635q3-2.5 6 0M840 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="869" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M862 635q3-2.5 6 0M876 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="893" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M886 635q3-2.5 6 0M900 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="792" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="806" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><rect x="820" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="834" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><rect x="848" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="862" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><rect x="876" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="890" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><path d="M796 617V603M846 617V603M896 617V603M796 606H896" fill="none" stroke="#13324d" stroke-width="2.5"/><path d="M896 603V588" stroke="#13324d" stroke-width="3"/><rect x="890" y="580" width="12" height="10" rx="2" fill="#f7c65c" stroke="#13324d" stroke-width="2"/><path d="M888 580h16l-8-6z" fill="#d8392b" stroke="#13324d" stroke-width="2"/><path d="M808 617V592" stroke="#13324d" stroke-width="3"/><rect x="762" y="573" width="92" height="21" rx="4" fill="#fffaf0" stroke="#13324d" stroke-width="2.5"/><text x="808" y="588" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="10.5" letter-spacing=".4" fill="#13324d">BUG HARBOR</text><path d="M893 626q3 4 6 0" fill="none" stroke="#13324d" stroke-width="1.6"/></g>`;
+const harbor = () =>
+  `<g stroke-linejoin="round" stroke-linecap="round"><rect x="797" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M790 635q3-2.5 6 0M804 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="833" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M826 635q3-2.5 6 0M840 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="869" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M862 635q3-2.5 6 0M876 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="893" y="623" width="6" height="12" rx="2" fill="#7a4a24" stroke="#13324d" stroke-width="2"/><path d="M886 635q3-2.5 6 0M900 635q3-2.5 6 0" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/><rect x="792" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="806" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><rect x="820" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="834" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><rect x="848" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="862" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><rect x="876" y="617" width="13" height="7" rx="1.5" fill="#c98a4a" stroke="#13324d" stroke-width="2"/><rect x="890" y="617" width="13" height="7" rx="1.5" fill="#d9a066" stroke="#13324d" stroke-width="2"/><path d="M796 617V603M846 617V603M896 617V603M796 606H896" fill="none" stroke="#13324d" stroke-width="2.5"/><path d="M896 603V588" stroke="#13324d" stroke-width="3"/><rect x="890" y="580" width="12" height="10" rx="2" fill="#f7c65c" stroke="#13324d" stroke-width="2"/><path d="M888 580h16l-8-6z" fill="#d8392b" stroke="#13324d" stroke-width="2"/><path d="M808 617V592" stroke="#13324d" stroke-width="3"/><rect x="762" y="573" width="92" height="21" rx="4" fill="#fffaf0" stroke="#13324d" stroke-width="2.5"/><text x="808" y="588" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="10.5" letter-spacing=".4" fill="#13324d">BUG HARBOR</text><path d="M893 626q3 4 6 0" fill="none" stroke="#13324d" stroke-width="1.6"/></g>`;
 
 document.getElementById("deco").innerHTML = [
   tree(60, 470, 0.9),
@@ -737,4 +759,3 @@ document.querySelectorAll(".stabs button").forEach((b) =>
     });
   }),
 );
-
