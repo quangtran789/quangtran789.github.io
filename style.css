@@ -231,6 +231,19 @@ nav {
   letter-spacing: 4px;
   font-weight: 700;
 }
+@media (max-width: 600px) {
+  /* Điện thoại: 2 hàng gọn, không để mũi tên lủng lẳng cuối dòng */
+  .chain {
+    display: grid;
+    grid-template-columns: max-content max-content max-content;
+    justify-content: start;
+    gap: 8px 8px;
+    justify-items: start;
+  }
+  .chain > :nth-child(4) {
+    display: none;
+  }
+}
 
 /* Bản đồ */
 .map {
