@@ -1766,11 +1766,14 @@ Running 67 tests using 6 workers
 .bughunt b{background:#13324d;color:#fff;border-radius:999px;padding:1px 9px;font-size:13px}
 .bughunt.done{background:#f7c65c;box-shadow:0 0 0 2px #fffaf0,0 6px 14px rgba(0,0,0,.25)}@media(min-width:641px){.bughunt .bh-t{white-space:nowrap}}
 .bughunt.bh-pop{animation:bhpop .4s ease-out}@keyframes bhpop{50%{transform:scale(1.08)}}
-@media(max-width:640px){.bughunt .bh-t{display:none}.bughunt{padding:6px 10px}.hb2{top:110px}}
+@media(max-width:640px){.bughunt .bh-t{display:none}.bughunt{padding:6px 10px;transition:opacity .3s,transform .3s}.bughunt.away{opacity:0;transform:translateY(16px);pointer-events:none}.hb2{top:110px}}
 @media(prefers-reduced-motion:reduce){.hbug.found,.bughunt.bh-pop{animation:none}.hbug.found{opacity:0}}
 </style><script>(()=>{const found=new Set(),box=document.getElementById('bughunt'),cnt=document.getElementById('bhCount'),txt=box.querySelector('.bh-t');
 function catchBug(el){const n=el.dataset.bug;if(found.has(n))return;found.add(n);el.classList.add('found');el.setAttribute('aria-hidden','true');el.tabIndex=-1;cnt.textContent=found.size+'/3';box.classList.remove('bh-pop');void box.offsetWidth;box.classList.add('bh-pop');
 if(found.size===3){box.classList.add('done');txt.textContent="All bugs caught! You'd make a good tester too";txt.style.display='inline'}else{txt.textContent='Bug caught! Keep looking'}}
+let t;function hide(){if(innerWidth<=640&&scrollY>500&&!box.classList.contains('done'))box.classList.add('away')}
+addEventListener('scroll',()=>{if(innerWidth>640)return;if(scrollY<=500){box.classList.remove('away');return}clearTimeout(t);if(!box.dataset.hold)box.classList.add('away')},{passive:true});
+const _c=catchBug;catchBug=function(el){box.classList.remove('away');box.dataset.hold=1;clearTimeout(t);t=setTimeout(()=>{delete box.dataset.hold;hide()},2500);_c(el)};
 document.querySelectorAll('.hbug').forEach(el=>{el.addEventListener('click',()=>catchBug(el));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();catchBug(el)}})})})()</script>
 </body>
 </html>

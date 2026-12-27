@@ -1516,8 +1516,12 @@ footer .wrap {
   }
   .map {
     width: 860px; /* giữ bản đồ to */
+    height: 370px; /* cắt bớt phần trời trống phía trên */
     max-width: none;
     max-height: none;
+  }
+  .intro {
+    padding-bottom: 14px; /* bản đồ lên gần chữ hơn */
   }
   .swipe {
     display: block;

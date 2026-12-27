@@ -258,8 +258,10 @@ pf.innerHTML = filters
 pjEl.innerHTML =
   projects
     .map((p) => {
-      const top = p.points.slice(0, 3); // 3 ý đầu: luôn hiện
-      const more = p.points.slice(3); // phần còn lại: ẩn trong "+ more"
+      // Điện thoại: chỉ hiện 1 ý đầu cho thẻ gọn, phần còn lại nằm trong "+ more"
+      const k = matchMedia("(max-width: 640px)").matches ? 1 : 3;
+      const top = p.points.slice(0, k);
+      const more = p.points.slice(k);
       return `
   <article class="pj ${p.main ? "main" : ""}" data-cat="${p.cat}">
     <div class="top">
