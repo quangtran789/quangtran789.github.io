@@ -151,12 +151,12 @@ const projects = [
     where: "Personal project · 2026",
     title: "OrangeHRM Test Automation – Playwright",
     stats: [
-      ["66", "tests"],
+      ["86", "tests"],
       ["3", "real bugs"],
     ],
     desc: "UI and API test automation for OrangeHRM, an open-source HR system, running in Docker.",
     points: [
-      "Wrote 66 automated tests for Login, Logout, Dashboard and PIM, including 32 for Add Employee.",
+      "Wrote 86 automated tests for Login, Logout, Dashboard and PIM: 32 for Add Employee and 22 for Employee List (search, filters, delete, sort, pagination).",
       "Found 3 real bugs, reported them in GitHub Issues and marked them with test.fail() so the suite stays green until they are fixed.",
       "Used Page Object Model, custom fixtures and data-driven tests.",
       "Logged in once with storageState; used the API to create and clean up test data.",
@@ -302,8 +302,8 @@ pjEl.innerHTML =
 function nextCard() {
   const next = [
     [
-      "Employee List tests",
-      "Add search and filter tests to my OrangeHRM suite",
+      "Admin – User Management",
+      "Add tests for creating, editing and searching system users",
     ],
     ["Run on Firefox", "Run the same Playwright suite on a second browser"],
     [
